@@ -1,9 +1,9 @@
 # Opora
 
-> Opora is an iPhone app for adults with ADHD. It has a focus timer calibrated to your own focus length, tasks sorted as animals by urgency, and short CBT and DBT exercises for the moments you stall. The App Store lists it as "Opora: ADHD Timer & Focus Pet". The download is free and it runs on iOS 17 or later, in 31 languages, including English, Russian and Spanish.
+> Opora is an iPhone app for adults with ADHD. It has a focus timer calibrated to your own focus length, tasks sorted into four weirdos by urgency, and short CBT and DBT exercises for the moments you stall. The App Store lists it as "Opora: ADHD Timer & Focus Pet". The download is free and it runs on iOS 17 or later, in 31 languages, including English, Russian and Spanish.
 
 - Calibration finds your own focus length, 12 minutes or 40, and the timer runs on it. At each boundary the timer waits for your tap.
-- Tasks go into four animals: buffalo (urgent and important, three at most), elephant (big, needs splitting), rabbit (quick) and panda (can wait).
+- Tasks go to four weirdos: Norman (urgent and important, three at most), Swolley (big, needs splitting), Toasty (quick) and Puddle (can wait).
 - The practices include 5-4-3-2-1 grounding, TIPP, STOP, paced breathing and Piers Steel's procrastination equation. All of them are open without Plus.
 - A skills course of nine short lessons sits next to the practices. The first lesson and part of the second are free, and Plus opens the rest.
 - In the evening you pick tomorrow's first step. In the morning one notification arrives in your words and the timer opens with that task.
