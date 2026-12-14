@@ -1,14 +1,11 @@
-// ASRS v1.1, 18 items: Part A screener as the WHO checklist shades it, plus DSM-5 group counts. GA gets the result group only.
+// ASRS v1.1, 18 items: Part A screener as the WHO checklist shades it, plus DSM-5 group counts.
 (() => {
   const form = document.querySelector('.test-form');
   const result = document.querySelector('.test-result');
   const questions = [...form.querySelectorAll('.test-q')];
-  const track = (name, params) => window.oporaTrack && oporaTrack(name, params);
-  let started = false;
   let band, profile;
 
   form.addEventListener('change', (event) => {
-    if (!started) { started = true; track('adhd_test_start'); }
     event.target.closest('fieldset').querySelector('.test-missing').hidden = true;
   });
 
@@ -42,10 +39,7 @@
     result.hidden = false;
     result.focus();
     result.scrollIntoView({ block: 'start' });
-    track('adhd_test_complete', { band, profile });
   });
-
-  result.querySelector('[data-install]').addEventListener('click', () => track('adhd_test_install_click', { band, profile }));
 
   result.querySelector('.test-again').addEventListener('click', () => {
     form.reset();
