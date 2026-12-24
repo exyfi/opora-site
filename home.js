@@ -35,8 +35,8 @@
   const root = document.documentElement, hero = $('.hero'), sheet = $('.heaven'), cradle = $('.cradle'), sun = $('.sun'), hang = $('.hang');
   const swing = (deg) => calm.matches || hang.animate([0, deg, -deg * .7, deg * .4, -deg * .2, 0].map((r) => ({ transform: `rotate(${r}deg)`, easing: 'ease-in-out' })), { duration: 1500 });
   const paintSky = async () => {
-    await Promise.all([...$$('img', cradle).map((i) => i.decode().catch(() => {})), wait(500)]);
-    const vw = hero.clientWidth, w = cradle.offsetWidth, body = cradle.firstElementChild, ms = Math.max(2000, Math.min(3000, vw * 2.4));
+    await Promise.all([...$$('img', cradle).map((i) => i.decode().catch(() => {})), wait(120)]);
+    const vw = hero.clientWidth, w = cradle.offsetWidth, body = cradle.firstElementChild, ms = Math.max(1200, Math.min(1500, vw * 1.2));
     const go = (el, from, to, options) => el.animate([{ transform: `translateX(${from}px)` }, { transform: `translateX(${to}px)` }], options);
     cradle.classList.add('is-here'); sheet.classList.add('is-here');
     $$('.poles g', cradle).forEach((g, i) => g.animate([0, 9, -7, 8, -9, 6, 0].map((r) => ({ transform: `rotate(${i ? -r : r}deg)`, easing: 'ease-in-out' })), { duration: ms }));
@@ -45,21 +45,22 @@
     await go(cradle, -w, vw, { duration: ms, easing: 'cubic-bezier(.4, .1, .7, 1)' }).finished;
     // Back with the sun over their heads. At its place they let go, and it flies up to the hook.
     cradle.classList.add('is-carrying');
-    const at = sun.offsetLeft + sun.offsetWidth / 2 - w / 2, low = cradle.offsetHeight - w * .4 - sun.offsetHeight + 24, back = { duration: 1100, easing: 'cubic-bezier(.2, .7, .3, 1)', fill: 'forwards' };
+    const at = sun.offsetLeft + sun.offsetWidth / 2 - w / 2, low = cradle.offsetHeight - w * .4 - sun.offsetHeight + 24, back = { duration: 700, easing: 'cubic-bezier(.2, .7, .3, 1)', fill: 'forwards' };
     sun.classList.add('is-here', 'is-loose');
     const carried = sun.animate([{ transform: `translate(${vw - at}px, ${low}px)` }, { transform: `translateY(${low}px)` }], back);
     const held = go(cradle, vw, at, back);
     await held.finished;
-    await body.animate([{ transform: 'none' }, { transform: 'translateY(5px)' }, { transform: 'translateY(-7px)' }, { transform: 'none' }], { duration: 300 }).finished;
+    await body.animate([{ transform: 'none' }, { transform: 'translateY(5px)' }, { transform: 'translateY(-7px)' }, { transform: 'none' }], { duration: 160 }).finished;
     sun.classList.remove('is-loose');
     carried.cancel();
-    await sun.animate([{ transform: `translateY(${low}px)` }, { transform: 'translateY(-10px)', offset: .75 }, { transform: 'none' }], { duration: 380, easing: 'ease-out' }).finished;
+    await sun.animate([{ transform: `translateY(${low}px)` }, { transform: 'translateY(-10px)', offset: .75 }, { transform: 'none' }], { duration: 280, easing: 'ease-out' }).finished;
     swing(9);
-    await wait(250);
-    held.cancel();
-    await cradle.animate([{ transform: `translate(${at}px, 0)` }, { transform: `translate(${at}px, -110%)` }], { duration: 650, easing: 'cubic-bezier(.5, 0, .8, .4)' }).finished;
-    cradle.classList.remove('is-here');
     root.classList.remove('is-blank');
+    cradle.style.visibility = 'visible';
+    held.cancel();
+    await cradle.animate([{ transform: `translate(${at}px, 0)` }, { transform: `translate(${at}px, -110%)` }], { duration: 450, easing: 'cubic-bezier(.5, 0, .8, .4)' }).finished;
+    cradle.style.visibility = '';
+    cradle.classList.remove('is-here');
   };
   const sky = calm.matches ? Promise.resolve() : paintSky().catch(() => root.classList.remove('is-blank'));
   const pull = () => {
@@ -349,8 +350,7 @@
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   const DAY = ['#3F8F43', '#4C9E49', '#5DAF57', '#2F7F3D'], NIGHT = ['#3C5344', '#45604D', '#4F6B57', '#34483B'], PETALS = ['#fff', '#F7A8C0', '#FFD65C', '#A9A3EE'];
   function plant() {
-    const dpr = Math.min(2, devicePixelRatio || 1);
-    const w = canvas.clientWidth;
+    const w = canvas.clientWidth, dpr = Math.min(w > 700 ? 1.5 : 2, devicePixelRatio || 1);
     if (w === W) return;
     W = w; H = canvas.clientHeight; seed = 7;
     canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -372,17 +372,20 @@
       for (let x = 17; x < W; x += 41) if (x > laid + 4) { ctx.beginPath(); ctx.arc(x, top + 13 + x % 9, 2 + x % 3, 0, 7); ctx.fill(); }
     }
     if (laid > 0) { ctx.fillStyle = greens[1]; ctx.fillRect(0, H - 24, Math.min(laid, W), 24); }
+    // One path per shade: four fills a frame instead of three hundred.
+    const paths = greens.map(() => new Path2D()), heads = [];
     for (const b of blades) {
       if (b.g < .02) continue;
       const h = b.h * b.g;
-      const a = b.lean + b.a, tx = b.x + Math.sin(a) * h, ty = H - Math.cos(a) * h, mx = b.x + Math.sin(a * .35) * h * .55, my = H - h * .55;
-      ctx.fillStyle = greens[b.c];
-      ctx.beginPath(); ctx.moveTo(b.x - b.w / 2, H); ctx.quadraticCurveTo(mx - b.w / 3, my, tx, ty); ctx.quadraticCurveTo(mx + b.w / 3, my, b.x + b.w / 2, H); ctx.fill();
-      if (b.f) {
-        ctx.fillStyle = b.f;
-        for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(tx + Math.cos(a + i * 1.257) * 4.6, ty + Math.sin(a + i * 1.257) * 4.6, 3.6, 0, 7); ctx.fill(); }
-        ctx.fillStyle = b.f === '#FFD65C' ? '#B86A12' : '#F2A51E'; ctx.beginPath(); ctx.arc(tx, ty, 3, 0, 7); ctx.fill();
-      }
+      const a = b.lean + b.a, tx = b.x + Math.sin(a) * h, ty = H - Math.cos(a) * h, mx = b.x + Math.sin(a * .35) * h * .55, my = H - h * .55, path = paths[b.c];
+      path.moveTo(b.x - b.w / 2, H); path.quadraticCurveTo(mx - b.w / 3, my, tx, ty); path.quadraticCurveTo(mx + b.w / 3, my, b.x + b.w / 2, H);
+      if (b.f) heads.push([b.f, tx, ty, a]);
+    }
+    for (const i of [3, 0, 1, 2]) { ctx.fillStyle = greens[i]; ctx.fill(paths[i]); }
+    for (const [f, tx, ty, a] of heads) {
+      ctx.fillStyle = f;
+      for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.arc(tx + Math.cos(a + i * 1.257) * 4.6, ty + Math.sin(a + i * 1.257) * 4.6, 3.6, 0, 7); ctx.fill(); }
+      ctx.fillStyle = f === '#FFD65C' ? '#B86A12' : '#F2A51E'; ctx.beginPath(); ctx.arc(tx, ty, 3, 0, 7); ctx.fill();
     }
   }
   function frame(now) {
@@ -424,6 +427,9 @@
     const [fish, swole] = $$('img', crew);
     await Promise.all([fish, swole].map((i) => { i.loading = 'eager'; return i.decode().catch(() => {}); }));
     crew.style.visibility = 'visible';
+    // Each mover gets its own layer for the ride, so a frame moves pictures instead of redrawing them.
+    const movers = [crew, roll, swole];
+    movers.forEach((el) => { el.style.willChange = 'transform'; });
     hush(true);
     await cross(-20, W + 260, Math.max(2600, Math.min(4200, W * 5)), (x, p) => {
       laid = x - 30;
@@ -433,6 +439,7 @@
       swole.style.transform = `rotate(${Math.sin(x / 9) * 4}deg)`;
     });
     crew.style.visibility = 'hidden';
+    movers.forEach((el) => { el.style.willChange = ''; });
     laid = Infinity;
     for (const b of blades) b.g = 1;
     wake();
@@ -445,6 +452,7 @@
     lawn.prepend(thief);
     await Promise.all($$('img', thief).map((i) => i.decode().catch(() => {})));
     thief.style.visibility = 'visible';
+    thief.style.willChange = 'transform';
     hush(true);
     const long = thief.offsetWidth;
     spin(thief, 5, { duration: 1700 });
