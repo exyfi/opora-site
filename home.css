@@ -28,7 +28,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { background: var(--sky-ground); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
-  margin: 0; overflow-x: clip; background: var(--deep); color: var(--ink);
+  margin: 0; overflow-x: clip; background: var(--sky-ground); color: var(--ink);
   font: 500 1.0625rem/1.5 var(--font); -webkit-font-smoothing: antialiased;
 }
 img, svg, canvas { display: block; }
@@ -130,6 +130,8 @@ button { font: inherit; color: inherit; border: 0; background: none; padding: 0;
 .stars { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; }
 .stars g { transform: translate(var(--x), -30px); transition: transform .5s var(--spring) var(--d); }
 .is-night .stars g { transform: translate(var(--x), var(--y)); }
+/* Threads hang behind the logo and the language, not across them */
+.is-night :is(.brand, .lang) { background: var(--sky-ground); }
 .stars path { fill: #E9D9A8; } .stars path:first-child { fill: none; stroke: #5D6A63; stroke-width: 1; }
 .chev { color: var(--forest); }
 
@@ -241,7 +243,7 @@ button { font: inherit; color: inherit; border: 0; background: none; padding: 0;
 .loot { position: absolute; inset: calc(214 * var(--u)) 0 0; display: grid; align-content: start; justify-items: center; gap: .625rem; visibility: hidden; }
 .loot p { font-size: 1.125rem; font-weight: 800; }
 .heist.is-away .loot { visibility: visible; }
-.street .say.is-riding { right: calc(80 * var(--u)); }
+.street .say.is-riding { right: calc(80 * var(--u)); translate: 10% -8px; }
 
 /* Shield */
 .shield { background: var(--lake-ground); }

@@ -278,11 +278,12 @@
       if (!entry.isIntersecting) return;
       near.disconnect();
       // One glance at the five of them, then they go.
-      await Promise.all([wait(350), art]);
+      await Promise.all([wait(200), art]);
       await ride();
       stolen();
-    }, { threshold: .5 });
-    near.observe($('.street'));
+    // The five must stand above the button that follows the reader, or nobody sees them jump.
+    }, { threshold: .5, rootMargin: `0px 0px -${$('.follow').offsetHeight}px` });
+    near.observe(gang[0]);
   }
 
   // Pictures of the closed tabs load before anyone opens them, so the phone is never black.
