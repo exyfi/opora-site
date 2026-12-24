@@ -1028,3 +1028,12 @@ a:hover { text-decoration-thickness: 2px; }
 
 .course-cta { margin-top: var(--space-lg); }
 .course-shot { display: block; width: min(100%, 20rem); height: auto; margin-top: var(--space-xl); border-radius: 24px; }
+
+/* App comparison: the table scrolls sideways inside its own box on a phone */
+.compare { overflow-x: auto; }
+.compare-note { color: var(--ink-muted); }
+.test-explain + .test-opora { margin-top: var(--space-2xl); }
+.compare table { border-collapse: collapse; min-width: 40rem; width: 100%; font-size: .9375rem; line-height: 1.4; }
+.compare th, .compare td { text-align: start; vertical-align: top; padding: .625rem .75rem .625rem 0; border-top: 1px solid rgb(42 37 29 / .14); }
+.compare thead th { border-top: 0; }
+.compare th { font-weight: 800; }

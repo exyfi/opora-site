@@ -1,26 +1,40 @@
 # Opora
 
-> Opora is an iPhone app for adults with ADHD. It has a focus timer calibrated to your own focus length, tasks sorted into four weirdos by urgency, and short CBT and DBT exercises for the moments you stall. The App Store lists it as "Opora: ADHD Timer & Focus Pet". The download is free and it runs on iOS 17 or later, in 31 languages, including English, Russian and Spanish.
+> Opora is an iPhone app made for people with ADHD. One app holds a planner, a visual focus timer set to your own focus length, an app shield that blocks distracting apps, meditations, SOS practices and short skills lessons. The App Store lists it as "Opora: ADHD Planner & Timer" (in Russian, "Опора: СДВГ-планер и фокус"). It is free to download, runs on iOS 17 or later and is available in 31 languages, including English, Russian and Spanish. The developer is Daniil Bolotov.
 
-- Calibration finds your own focus length, 12 minutes or 40, and the timer runs on it. At each boundary the timer waits for your tap.
-- Tasks go to four weirdos: Norman (urgent and important, three at most), Swolley (big, needs splitting), Toasty (quick) and Puddle (can wait).
-- The practices include 5-4-3-2-1 grounding, TIPP, STOP, paced breathing and Piers Steel's procrastination equation. All of them are open without Plus.
-- A skills course of nine short lessons sits next to the practices. The first lesson and part of the second are free, and Plus opens the rest.
-- In the evening you pick tomorrow's first step. In the morning one notification arrives in your words and the timer opens with that task.
-- Each finished interval plants something in a grove. A missed day takes nothing away, and your level never goes down.
-- Opora needs no account and shows no ads. Tasks and sessions stay on the iPhone. Anonymous usage events go to TelemetryDeck and Google Analytics.
-- During a work round a shield closes the apps you choose: up to 3 items free (an app, a category or a site), the whole list with Plus.
-- Opora Plus is one purchase ($29.99 in the US), a yearly subscription with a free first week ($19.99) or a monthly one ($4.99). It adds statistics over 14 days and 10 weeks, the fullscreen garden, looks for the timer and the grove, the companion's wardrobe, all nine course lessons, and tools such as the Descartes square.
-- Opora does not replace care from a specialist.
+## Who it suits
+
+- People who know what to do and can't get started: a timer round started from a task begins at 5 minutes.
+- People for whom 25-minute pomodoro doesn't fit: a stopwatch measures your focus three times, and you can save the average as your own round length, from 5 to 90 minutes.
+- People who want a planner, a timer and an app blocker in one iPhone app.
+- It is iPhone only, with no iPad, Mac, Apple Watch or Android app. It has no AI assistant. It does not replace care from a specialist.
+
+## Features
+
+- Planner: a task is typed in one line ("tomorrow at 3 pm", "every Monday") or added with Siri ("Opora, new task"). Siri phrases and typed dates work in English, Russian, Ukrainian and Spanish. The Day tab in Tasks shows where to start. One to three main tasks of the week each keep their next step.
+- Timer: at each boundary it waits for your tap, and auto-start is optional. A countdown stays on the Lock Screen and in the Dynamic Island.
+- App shield: the apps you pick stay closed through Screen Time. One can be opened for 10 minutes or for the rest of the day. Three apps are free, Plus allows up to 50 plus categories and websites.
+- SOS practices, always free: 5-4-3-2-1 grounding, paced breathing, TIPP and STOP.
+- Meditations from 1 to 20 minutes, with a voice that says what to do in every pause. The SOS meditation (1, 3 or 5 minutes) and Thought Clouds up to 5 minutes are free; the rest need Plus.
+- Nine short skills lessons for people with ADHD, each with a practice in the app. The first is free.
+- Habits with a goal of 7, 25, 50 or 100 times and no deadline. A missed day takes nothing away, and there is no streak to lose.
+- Adult ADHD self-check with the 18 questions of the WHO ASRS v1.1. It is not a diagnosis.
+
+## Price and privacy
+
+- Free: tasks, timer, habits, widgets, self-check, SOS practices, two short meditations, a shield for three apps, the first lesson.
+- Opora Plus in the US: $4.99 a month, $19.99 a year with a free first week, or $29.99 once.
+- No account and no ads. Tasks and sessions stay on the iPhone, with a copy in the user's private iCloud. De-identified usage events go to TelemetryDeck and Google Analytics. Plus status is checked through RevenueCat under an anonymous identifier.
 
 ## Pages
 
 - [Home, English](https://getopora.app/): features, the free part and Plus, questions
 - [Главная, русский](https://getopora.app/ru/): the same page in Russian
-- [ADHD self-check](https://getopora.app/adhd-test/): all 18 questions of the WHO ASRS v1.1 for adults, scored in the browser: the Part A screener result and the inattentive, hyperactive-impulsive or combined pattern by DSM-5 symptom counts; Russian at /ru/adhd-test/
-- [ADHD timer](https://getopora.app/adhd-timer/): how Opora's visual timer sets pomodoro-style rounds to your own focus length (measured by calibration, 5 to 90 minutes), compared with classic pomodoro
+- [ADHD apps for iPhone compared](https://getopora.app/adhd-apps-iphone/): Tiimo, Structured, Routinery, Focus To-Do and Opora, written by the maker of Opora; Russian at /ru/prilozheniya-sdvg/
+- [ADHD timer](https://getopora.app/adhd-timer/): how the timer sets rounds to your own focus length, compared with pomodoro and Flowtime
 - [ADHD task paralysis](https://getopora.app/adhd-task-paralysis/): what tends to cause it, six small ways to start, and how Opora does each one
 - [ADHD skills course](https://getopora.app/adhd-skills-course/): the nine short lessons in Opora, what each covers and which part is free
+- [ADHD self-check](https://getopora.app/adhd-test/): all 18 questions of the WHO ASRS v1.1 for adults, scored in the browser; Russian at /ru/adhd-test/
 - [Press kit](https://getopora.app/press/): app icon, character art and screenshots
 - [Support](https://getopora.app/support.html): contact support@getopora.app
 - [Privacy policy](https://getopora.app/privacy.html)

@@ -26,6 +26,26 @@
 
   window.oporaTrack = (name, params) => gtag('event', name, params);
 
+  // A visitor from an ad keeps the ad's name up to the App Store: ct becomes <source>-<campaign>-<place>, 30 characters at most.
+  // The tags travel in the links themselves, so nothing is stored on the device.
+  const query = new URLSearchParams(location.search);
+  const clean = (value) => (value || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const source = clean(query.get('utm_source'));
+  if (['google', 'meta', 'threads', 'tiktok'].includes(source)) {
+    const campaign = clean(query.get('utm_campaign'));
+    for (const link of document.querySelectorAll('a[href]')) {
+      const url = new URL(link.href);
+      if (url.hostname === 'apps.apple.com' && url.searchParams.has('ct')) {
+        const place = url.searchParams.get('ct').replace(/^([a-z]{2}(-[a-z]+)?-)?home-/, '').replace(/^ru-/, '');
+        const room = Math.max(0, 28 - source.length - place.length);
+        url.searchParams.set('ct', [source, campaign.slice(0, room).replace(/-$/, ''), place].filter(Boolean).join('-').slice(0, 30));
+      } else if (url.origin === location.origin && !link.getAttribute('href').startsWith('#')) {
+        for (const [key, value] of query) if (key.startsWith('utm_')) url.searchParams.set(key, value);
+      } else continue;
+      link.href = url;
+    }
+  }
+
   // Every App Store link carries ct=<placement>, the same label App Store Connect attributes installs to.
   document.addEventListener('click', (event) => {
     const link = event.target.closest('a[href*="apps.apple.com"]');
