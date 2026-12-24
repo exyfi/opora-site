@@ -73,17 +73,23 @@
     swing(5);
     trackOnce('sun_pull', { theme: night ? 'dark' : 'light' });
   };
-  let grab = null;
-  sun.addEventListener('pointerdown', (event) => { grab = event.clientY; sun.setPointerCapture(event.pointerId); });
-  sun.addEventListener('pointermove', (event) => { if (grab !== null) hang.style.setProperty('--pull', `${Math.max(0, Math.min(34, event.clientY - grab))}px`); });
-  for (const e of ['pointerup', 'pointercancel']) sun.addEventListener(e, () => {
-    const from = getComputedStyle(hang).getPropertyValue('--pull') || '0px';
-    grab = null;
+  let grab = null, pulled = 0, swallow = 0;
+  const cordTo = (px) => { pulled = Math.max(0, Math.min(34, px)); hang.style.setProperty('--pull', `${pulled}px`); };
+  sun.addEventListener('pointerdown', (event) => { grab = event.clientY; pulled = 0; sun.setPointerCapture(event.pointerId); });
+  sun.addEventListener('pointermove', (event) => { if (grab !== null) cordTo(event.clientY - grab); });
+  // A finger that has moved gets no click from the browser, so a real pull switches the light by itself. The mouse does get one: it is swallowed.
+  const letGo = (event) => {
+    if (grab === null) return;
+    const far = pulled;
+    grab = null; pulled = 0;
     hang.style.removeProperty('--pull');
-    if (!calm.matches && parseFloat(from) > 2) $('.cord').animate([{ transform: `translateY(${from})` }, { transform: 'translateY(-5px)' }, { transform: 'none' }], { duration: 220 });
-  });
-  // With the pointer captured a pull ends in a click on the same button, so a tap, a pull and the keyboard all come here.
-  sun.addEventListener('click', pull);
+    if (!calm.matches && far > 2) $('.cord').animate([{ transform: `translateY(${far}px)` }, { transform: 'translateY(-5px)' }, { transform: 'none' }], { duration: 220 });
+    if (event.type === 'pointerup' && far > 5) { swallow = performance.now(); pull(); }
+  };
+  sun.addEventListener('pointerup', letGo);
+  sun.addEventListener('pointercancel', letGo);
+  // A tap and the keyboard come here.
+  sun.addEventListener('click', () => { if (performance.now() - swallow > 400) pull(); });
 
   // The demo: pick a task, start a round, watch Cubie thaw, get the stamp.
   const demo = $('.phone');
