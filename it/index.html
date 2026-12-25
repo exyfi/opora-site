@@ -163,7 +163,7 @@
    "name": "Posso aggiungere attività con Siri?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Sì, in inglese, russo, ucraino e spagnolo. In inglese, di’ «Opora, new task» per aggiungerne una, «Opora, what’s next» per sentire la prossima o «Opora, help me start» per aprire il timer sulla prima attività di oggi. Puoi anche scrivere tutto su una riga: «tomorrow at 3 pm» o «every Monday» vengono riconosciuti in automatico. Le date dette o scritte funzionano nelle stesse quattro lingue."
+    "text": "Sì (dalla versione 1.37), in inglese, russo, ucraino e spagnolo. In inglese, di’ «Opora, new task» per aggiungerne una, «Opora, what’s next» per sentire la prossima o «Opora, help me start» per aprire il timer sulla prima attività di oggi. Puoi anche scrivere tutto su una riga: «tomorrow at 3 pm» o «every Monday» vengono riconosciuti in automatico. Le date dette o scritte funzionano nelle stesse quattro lingue."
    }
   },
   {
@@ -179,7 +179,7 @@
    "name": "Dove sono i miei dati?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Attività, sessioni e impostazioni stanno sul tuo iPhone, con una copia nel tuo iCloud privato. Opora non richiede un account e non mostra pubblicità, e puoi salvare un backup in un unico file. Opora verifica il tuo stato Plus con l’App Store e RevenueCat tramite un identificatore anonimo e invia eventi di utilizzo privi di dati identificativi a TelemetryDeck e Google Analytics. Questi eventi non contengono il testo delle attività né le risposte delle pratiche. I dettagli sono nell’informativa sulla privacy."
+    "text": "Attività, sessioni e impostazioni stanno sul tuo iPhone, con una copia nel tuo iCloud privato (dalla versione 1.37). Opora non richiede un account e non mostra pubblicità, e puoi salvare un backup in un unico file. Opora verifica il tuo stato Plus con l’App Store e RevenueCat tramite un identificatore anonimo e invia eventi di utilizzo privi di dati identificativi a TelemetryDeck e Google Analytics. Questi eventi non contengono il testo delle attività né le risposte delle pratiche. I dettagli sono nell’informativa sulla privacy."
    }
   }
  ]
@@ -311,7 +311,7 @@ giù le mani dalla moto</p>
       </div>
       <div class="reasons">
         <div><h3>Planner, timer e blocco app insieme</h3><p>Scegli un’attività e avvia un round. Al posto del feed, le app che ti distraggono mostrano uno scudo. Di solito per questo serve un’app a parte.</p></div>
-        <div><h3>Salti un giorno, non perdi niente</h3><p>Non c’è nessuna serie da interrompere. Piante, livello e abitudini restano dove li hai lasciati.</p></div>
+        <div><h3>Salti un giorno, non perdi niente</h3><p>Piante, livello e abitudini restano dove li hai lasciati.</p></div>
         <div><h3>Paghi una volta, o non paghi</h3><p>Planner, timer, abitudini e SOS sono gratis. Plus si può comprare una volta sola, senza abbonamento.</p></div>
       </div>
     </div>
@@ -321,7 +321,7 @@ giù le mani dalla moto</p>
     <div class="wrap duo">
       <div>
         <h2 class="title" id="shield-title">Un blocco app con&nbsp;il&nbsp;buttafuori</h2>
-        <p class="lead">Scegli le app che ti distraggono. Durante un round, al loro posto si apre uno scudo. Se te ne serve davvero una, puoi farla entrare per 10&nbsp;minuti. Bloccare 3&nbsp;app è gratis.</p>
+        <p class="lead">Scegli le app che ti distraggono. Durante un round, al loro posto si apre uno scudo. Se te ne serve davvero una, puoi togliere lo scudo. Resta tolto fino alla fine del round. Bloccare 3&nbsp;app è gratis.</p>
       </div>
       <div class="door">
         <div class="home">
@@ -342,8 +342,8 @@ giù le mani dalla moto</p>
           </div>
         </div>
         <p class="say who" aria-live="polite" data-stop="%? è in lista.
-quindi no" data-back="ecco. circolare" data-open="10 minuti.
-li sto contando">dai. aprine una</p>
+quindi no" data-back="ecco. circolare" data-open="e va bene.
+niente scudo in questo round">dai. aprine una</p>
         <img class="bouncer who" src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt="Sergente Pera, una pera con occhiali da sole e walkie-talkie, di guardia alla porta">
       </div>
     </div>
@@ -369,7 +369,7 @@ nel sonno</p><img src="../art/taxcrab-neutral.webp" width="424" height="512" loa
         <div class="shot"><img src="../shots/137/it-day.webp" width="603" height="1311" loading="lazy" alt="Schermata di Opora: Planner"></div>
       </div>
       <div class="panel" role="tabpanel" id="panel-meditation-hub" aria-labelledby="tab-meditation-hub" hidden>
-        <p class="about">Con voce guida, da 1 a 20&nbsp;minuti. Ce n’è una per quando non riesci a iniziare. SOS e una versione breve di Nuvole di pensieri sono gratis, le altre sono in Plus.</p>
+        <p class="about">Con voce guida, da 1 a 20&nbsp;minuti. Ce n’è una per quando non riesci a iniziare. SOS (dalla versione&nbsp;1.37) e una versione breve di Nuvole di pensieri sono gratis, le altre sono in Plus.</p>
         <div class="host"><p class="say">sto bene.
 davvero</p><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
         <div class="shot"><img src="../shots/137/it-meditation-hub.webp" width="603" height="1311" loading="lazy" alt="Schermata di Opora: Meditazioni"></div>
@@ -410,7 +410,7 @@ da due giorni</p><img src="../art/torn-neutral.webp" width="424" height="512" lo
         <li>Nomina 5 cose che vedi, 4 che puoi toccare, 3 che senti.</li>
         <li>Acqua fredda e movimento veloce, quando le emozioni fanno troppo rumore.</li>
         <li>Una pausa prima di premere Invia.</li>
-        <li>Una meditazione SOS con voce guida, da 1&nbsp;minuto.</li>
+        <li>Una meditazione SOS con voce guida, da 1&nbsp;minuto (dalla versione&nbsp;1.37).</li>
       </ul>
     </div>
   </section>
@@ -419,7 +419,7 @@ da due giorni</p><img src="../art/torn-neutral.webp" width="424" height="512" lo
     <div class="wrap">
       <h2 class="title" id="price-title">Gratis, senza limiti di tempo</h2>
       <div class="gratis">
-        <ul class="free" role="list"><li>Planner, abitudini, timer per la concentrazione e boschetto</li><li>Tutti gli esercizi SOS e la meditazione SOS</li><li>Blocco di 3 app</li><li>La prima lezione di abilità e parte della seconda</li></ul>
+        <ul class="free" role="list"><li>Planner, abitudini, timer per la concentrazione e boschetto</li><li>Tutti gli esercizi SOS e la meditazione SOS (dalla versione&nbsp;1.37)</li><li>Blocco di 3 app</li><li>La prima lezione di abilità e parte della seconda</li></ul>
         <div class="host legal"><p class="say">è gratis.
 l’avvocato è furioso</p><img src="../art/corporatefrog-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
@@ -428,7 +428,7 @@ l’avvocato è furioso</p><img src="../art/corporatefrog-neutral.webp" width="4
         <div><img src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Blocca fino a 50 app, categorie e siti</h3><p>Lo scudo conta ogni volta che ti ha riportato all’attività.</p></div><p class="vs"><span>Gratis <b>3</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>50</b></span></p><div class="stat"><b>Scudo nel round</b><strong>7 ritorni</strong><span>all’attività in 7 giorni</span><b>2,8 h di round con lo scudo</b><span class="month">30 giorni: 12 ritorni, 7,5 h</span></div></div>
         <div><img src="../art/banana-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Guarda quando ti concentri meglio</h3><p>Un grafico ora per ora, l’andamento di 10 settimane e un riepilogo della settimana.</p></div><div class="stat"><b>Concentrazione per ora del giorno</b><svg viewBox="0 0 300 118" aria-hidden="true"><path fill="#FAEBD7" d="M108 0h48v96h-48z"/><rect x="122" y="6" width="9" height="90" rx="2" fill="#C4730A"/><rect x="134" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="110" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="146" y="80.4" width="9" height="15.6" rx="2" fill="#1E9150"/><rect x="218" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><rect x="230" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><path stroke="#DDD5C5" d="M0 96h300"/><g fill="#5A5346" font-size="13" text-anchor="middle"><text x="6" y="114">0</text><text x="78" y="114">6</text><text x="150" y="114">12</text><text x="222" y="114">18</text></g></svg><span>Picco: 10:00</span></div></div>
         <div><img src="../art/wizardchicken-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Tutte e nove le lezioni di abilità</h3><p>Come iniziare, come non mollare, come riposare. Con pratica in ogni lezione.</p></div><p class="vs"><span>Gratis <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>9</b></span></p></div>
-        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Tutte e otto le meditazioni, fino a 20 minuti</h3><p>Con voce guida. Prima di concentrarsi, prima di dormire, accanto al falò e una per «non riesco a iniziare».</p></div><p class="vs"><span>Gratis <b>2</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
+        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Tutte e otto le meditazioni, fino a 20 minuti</h3><p>Con voce guida. Prima di concentrarsi, prima di dormire, accanto al falò e una per «non riesco a iniziare».</p></div><p class="vs"><span>Gratis <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
       </div>
       <div class="offer">
         <div>
@@ -446,9 +446,9 @@ l’avvocato è furioso</p><img src="../art/corporatefrog-neutral.webp" width="4
         <h2>Domande</h2>
         <details><summary>Cosa succede se salto un giorno?</summary><p>Non muore niente e il tuo livello non scende mai. Abitudini, piante e il tuo compagno restano dove li hai lasciati.</p></details>
         <details><summary>In cosa Opora è diversa da un timer pomodoro da 25 minuti?</summary><p>Un round avviato da un’attività parte da 5&nbsp;minuti. La calibrazione trova la tua durata di concentrazione, 12&nbsp;minuti o 40, e puoi salvarla per i tuoi round. Di base il timer aspetta un tuo tocco a ogni passaggio tra round e pausa.</p></details>
-        <details><summary>Posso aggiungere attività con Siri?</summary><p>Sì, in inglese, russo, ucraino e spagnolo. In inglese, di’ «Opora, new task» per aggiungerne una, «Opora, what’s next» per sentire la prossima o «Opora, help me start» per aprire il timer sulla prima attività di oggi. Puoi anche scrivere tutto su una riga: «tomorrow at 3 pm» o «every Monday» vengono riconosciuti in automatico. Le date dette o scritte funzionano nelle stesse quattro lingue.</p></details>
+        <details><summary>Posso aggiungere attività con Siri?</summary><p>Sì (dalla versione 1.37), in inglese, russo, ucraino e spagnolo. In inglese, di’ «Opora, new task» per aggiungerne una, «Opora, what’s next» per sentire la prossima o «Opora, help me start» per aprire il timer sulla prima attività di oggi. Puoi anche scrivere tutto su una riga: «tomorrow at 3 pm» o «every Monday» vengono riconosciuti in automatico. Le date dette o scritte funzionano nelle stesse quattro lingue.</p></details>
         <details><summary>Opora sostituisce la terapia?</summary><p>No. Opora non sostituisce le cure di uno specialista. Le pratiche sono esercizi brevi per un momento difficile, e ognuna spiega a cosa servono i suoi passi.</p></details>
-        <details><summary>Dove sono i miei dati?</summary><p>Attività, sessioni e impostazioni stanno sul tuo iPhone, con una copia nel tuo iCloud privato. Opora non richiede un account e non mostra pubblicità, e puoi salvare un backup in un unico file. Opora verifica il tuo stato Plus con l’App Store e RevenueCat tramite un identificatore anonimo e invia eventi di utilizzo privi di dati identificativi a TelemetryDeck e Google Analytics. Questi eventi non contengono il testo delle attività né le risposte delle pratiche. I dettagli sono nell’<a href="../privacy.html" hreflang="en">informativa sulla privacy</a>.</p></details>
+        <details><summary>Dove sono i miei dati?</summary><p>Attività, sessioni e impostazioni stanno sul tuo iPhone, con una copia nel tuo iCloud privato (dalla versione 1.37). Opora non richiede un account e non mostra pubblicità, e puoi salvare un backup in un unico file. Opora verifica il tuo stato Plus con l’App Store e RevenueCat tramite un identificatore anonimo e invia eventi di utilizzo privi di dati identificativi a TelemetryDeck e Google Analytics. Questi eventi non contengono il testo delle attività né le risposte delle pratiche. I dettagli sono nell’<a href="../privacy.html" hreflang="en">informativa sulla privacy</a>.</p></details>
       </div>
     </div>
   </section>

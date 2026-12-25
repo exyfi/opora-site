@@ -162,7 +162,7 @@
    "name": "Можно добавлять задачи через Siri?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Да. «Опора, новая задача» добавляет задачу, «Опора, что дальше» называет следующую, «Опора, помоги начать» открывает таймер для первой задачи дня. Текстом тоже хватает одной строки: «завтра в 15:00» и «по понедельникам» распознаются сами."
+    "text": "Да, с версии 1.37. «Опора, новая задача» добавляет задачу, «Опора, что дальше» называет следующую, «Опора, помоги начать» открывает таймер для первой задачи дня. Текстом тоже хватает одной строки: «завтра в 15:00» и «по понедельникам» распознаются сами."
    }
   },
   {
@@ -178,7 +178,7 @@
    "name": "Где мои данные?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Задачи, сессии и настройки хранятся на iPhone, а их копия в личном iCloud. Аккаунт Опоре не нужен, рекламы нет, а резервная копия сохраняется одним файлом. Статус Plus Опора проверяет через App Store и RevenueCat под анонимным идентификатором и отправляет обезличенные события использования в TelemetryDeck и Google Analytics. В этих событиях нет текста задач и ответов практик. Подробности в политике конфиденциальности."
+    "text": "Задачи, сессии и настройки хранятся на iPhone, а их копия в личном iCloud (с версии 1.37). Аккаунт Опоре не нужен, рекламы нет, а резервная копия сохраняется одним файлом. Статус Plus Опора проверяет через App Store и RevenueCat под анонимным идентификатором и отправляет обезличенные события использования в TelemetryDeck и Google Analytics. В этих событиях нет текста задач и ответов практик. Подробности в политике конфиденциальности."
    }
   }
  ]
@@ -310,7 +310,7 @@
       </div>
       <div class="reasons">
         <div><h3>Планер, таймер и&nbsp;блокировка вместе</h3><p>Выберите задачу и&nbsp;запустите круг. В&nbsp;отвлекающих приложениях вместо ленты откроется щит. Обычно для&nbsp;этого ставят отдельное приложение.</p></div>
-        <div><h3>Пропущенный день ничего не&nbsp;сжигает</h3><p>Серий нет, терять нечего. Растения, уровень и&nbsp;привычки остаются на&nbsp;месте.</p></div>
+        <div><h3>Пропущенный день ничего не&nbsp;сжигает</h3><p>Растения, уровень и&nbsp;привычки остаются на&nbsp;месте.</p></div>
         <div><h3>Платить один&nbsp;раз&nbsp;или&nbsp;не&nbsp;платить</h3><p>Планер, таймер, привычки и&nbsp;SOS бесплатны. Plus можно купить один раз, без&nbsp;подписки.</p></div>
       </div>
     </div>
@@ -320,7 +320,7 @@
     <div class="wrap duo">
       <div>
         <h2 class="title" id="shield-title">Блокировка приложений с&nbsp;вышибалой</h2>
-        <p class="lead">Выберите приложения, которые затягивают. Пока идёт круг фокуса, вместо них&nbsp;открывается щит. Если приложение правда нужно, его&nbsp;можно впустить на&nbsp;10&nbsp;минут. 3&nbsp;приложения можно блокировать бесплатно.</p>
+        <p class="lead">Выберите приложения, которые затягивают. Пока идёт круг фокуса, вместо них&nbsp;открывается щит. Если приложение правда нужно, щит&nbsp;можно снять. До&nbsp;конца круга он&nbsp;не&nbsp;вернётся. 3&nbsp;приложения можно блокировать бесплатно.</p>
       </div>
       <div class="door">
         <div class="home">
@@ -342,7 +342,8 @@
         </div>
         <p class="say who" aria-live="polite" data-stop="% в списке.
 поэтому нет" data-back="проходим,
-не задерживаем" data-open="10 минут. я засёк">ну-ну</p>
+не задерживаем" data-open="ладно.
+круг без щита">ну-ну</p>
         <img class="bouncer who" src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt="Грушевой, груша в тёмных очках и с рацией, стоит на входе">
       </div>
     </div>
@@ -362,13 +363,13 @@
         </div>
       </div>
       <div class="panel" role="tabpanel" id="panel-day" aria-labelledby="tab-day">
-        <p class="about">Напишите «стоматолог завтра в&nbsp;15:00», и&nbsp;дата поставится сама. Или&nbsp;скажите Siri: «Опора, новая задача».</p>
+        <p class="about">С&nbsp;версии&nbsp;1.37: напишите «стоматолог завтра в&nbsp;15:00», и&nbsp;дата поставится сама. Или&nbsp;скажите Siri: «Опора, новая задача».</p>
         <div class="host is-short"><p class="say">считаю налоги
 во&nbsp;сне</p><img src="../art/taxcrab-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
         <div class="shot"><img src="../shots/137/ru-day.webp" width="603" height="1311" loading="lazy" alt="Экран «Планер» в Опоре"></div>
       </div>
       <div class="panel" role="tabpanel" id="panel-meditation-hub" aria-labelledby="tab-meditation-hub" hidden>
-        <p class="about">С&nbsp;голосом, от&nbsp;1&nbsp;до&nbsp;20&nbsp;минут. Есть отдельная на&nbsp;случай, когда никак не&nbsp;начать. SOS и&nbsp;короткие «Облака мыслей» бесплатны, остальные в&nbsp;Plus.</p>
+        <p class="about">С&nbsp;голосом, от&nbsp;1&nbsp;до&nbsp;20&nbsp;минут. Есть отдельная на&nbsp;случай, когда никак не&nbsp;начать. Короткие «Облака мыслей» бесплатны, а&nbsp;с&nbsp;версии&nbsp;1.37&nbsp;бесплатна и&nbsp;SOS-медитация. Остальные в&nbsp;Plus.</p>
         <div class="host"><p class="say">мне&nbsp;норм.
 серьёзно</p><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
         <div class="shot"><img src="../shots/137/ru-meditation-hub.webp" width="603" height="1311" loading="lazy" alt="Экран «Медитации» в Опоре"></div>
@@ -409,7 +410,7 @@
         <li>Назовите 5&nbsp;предметов вокруг, 4&nbsp;ощущения и&nbsp;3&nbsp;звука.</li>
         <li>Холодная вода и&nbsp;быстрое движение, когда эмоции зашкаливают.</li>
         <li>Пауза перед тем, как&nbsp;отправить сообщение.</li>
-        <li>SOS-медитация с&nbsp;голосом, от&nbsp;1&nbsp;минуты.</li>
+        <li>SOS-медитация с&nbsp;голосом, от&nbsp;1&nbsp;минуты. Бесплатна с&nbsp;версии&nbsp;1.37.</li>
       </ul>
     </div>
   </section>
@@ -418,7 +419,7 @@
     <div class="wrap">
       <h2 class="title" id="price-title">Бесплатно и&nbsp;без&nbsp;срока</h2>
       <div class="gratis">
-        <ul class="free" role="list"><li>Планер, привычки, фокус-таймер и&nbsp;роща</li><li>Все&nbsp;SOS-практики и&nbsp;SOS-медитация</li><li>Блокировка 3&nbsp;приложений</li><li>Первый урок навыков и&nbsp;часть второго</li></ul>
+        <ul class="free" role="list"><li>Планер, привычки, фокус-таймер и&nbsp;роща</li><li>Все&nbsp;SOS-практики и&nbsp;SOS-медитация (с&nbsp;версии&nbsp;1.37)</li><li>Блокировка 3&nbsp;приложений</li><li>Первый урок навыков и&nbsp;часть второго</li></ul>
         <div class="host legal"><p class="say">бесплатно.
 юристы против</p><img src="../art/corporatefrog-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
@@ -427,7 +428,7 @@
         <div><img src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Блокировка до&nbsp;50&nbsp;приложений, категорий и&nbsp;сайтов</h3><p>Щит&nbsp;считает, сколько раз&nbsp;вернул к&nbsp;задаче.</p></div><p class="vs"><span>Бесплатно <b>3</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>50</b></span></p><div class="stat"><b>Щит&nbsp;на&nbsp;круге</b><strong>7&nbsp;возвратов</strong><span>к&nbsp;задаче за&nbsp;7&nbsp;дней</span><b>2,8&nbsp;ч&nbsp;в&nbsp;кругах со&nbsp;щитом</b><span class="month">30&nbsp;дней: 12&nbsp;возвратов, 7,5&nbsp;ч</span></div></div>
         <div><img src="../art/banana-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Когда лучше получается сосредоточиться</h3><p>Фокус по&nbsp;часам, тренд за&nbsp;10&nbsp;недель и&nbsp;разбор недели.</p></div><div class="stat"><b>Фокус по&nbsp;часам суток</b><svg viewBox="0 0 300 118" aria-hidden="true"><path fill="#FAEBD7" d="M108 0h48v96h-48z"/><rect x="122" y="6" width="9" height="90" rx="2" fill="#C4730A"/><rect x="134" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="110" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="146" y="80.4" width="9" height="15.6" rx="2" fill="#1E9150"/><rect x="218" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><rect x="230" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><path stroke="#DDD5C5" d="M0 96h300"/><g fill="#5A5346" font-size="13" text-anchor="middle"><text x="6" y="114">0</text><text x="78" y="114">6</text><text x="150" y="114">12</text><text x="222" y="114">18</text></g></svg><span>Пик: 10:00</span></div></div>
         <div><img src="../art/wizardchicken-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Все&nbsp;девять уроков навыков</h3><p>Как&nbsp;начать, как&nbsp;не&nbsp;бросить и&nbsp;как&nbsp;отдохнуть. Практика в&nbsp;каждом.</p></div><p class="vs"><span>Бесплатно <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>9</b></span></p></div>
-        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Восемь медитаций, до&nbsp;20&nbsp;минут</h3><p>С&nbsp;голосом. Перед фокусом, перед сном, у&nbsp;костра и&nbsp;когда никак не&nbsp;начать.</p></div><p class="vs"><span>Бесплатно <b>2</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
+        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Восемь медитаций, до&nbsp;20&nbsp;минут</h3><p>С&nbsp;голосом. Перед фокусом, перед сном, у&nbsp;костра и&nbsp;когда никак не&nbsp;начать.</p></div><p class="vs"><span>Бесплатно <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
       </div>
       <div class="offer">
         <div>
@@ -445,9 +446,9 @@
         <h2>Вопросы</h2>
         <details><summary>Что&nbsp;будет, если пропустить день?</summary><p>Ничего не&nbsp;завянет, уровень не&nbsp;упадёт. Привычки, роща и&nbsp;компаньон подождут.</p></details>
         <details><summary>Чем&nbsp;Опора отличается от&nbsp;таймера Pomodoro на&nbsp;25&nbsp;минут?</summary><p>Круг по&nbsp;задаче начинается с&nbsp;5&nbsp;минут. Калибровка подбирает длину фокуса, хоть 12&nbsp;минут, хоть 40, и&nbsp;её&nbsp;можно сохранить для&nbsp;своих кругов. На&nbsp;границе таймер по&nbsp;умолчанию ждёт нажатия.</p></details>
-        <details><summary>Можно добавлять задачи через&nbsp;Siri?</summary><p>Да. «Опора, новая задача» добавляет задачу, «Опора, что&nbsp;дальше» называет следующую, «Опора, помоги начать» открывает таймер для&nbsp;первой задачи дня. Текстом тоже хватает одной строки: «завтра в&nbsp;15:00» и&nbsp;«по&nbsp;понедельникам» распознаются сами.</p></details>
+        <details><summary>Можно добавлять задачи через&nbsp;Siri?</summary><p>Да, с&nbsp;версии 1.37. «Опора, новая задача» добавляет задачу, «Опора, что&nbsp;дальше» называет следующую, «Опора, помоги начать» открывает таймер для&nbsp;первой задачи дня. Текстом тоже хватает одной строки: «завтра в&nbsp;15:00» и&nbsp;«по&nbsp;понедельникам» распознаются сами.</p></details>
         <details><summary>Опора заменяет терапию?</summary><p>Нет. Опора не&nbsp;заменяет работу со&nbsp;специалистом. Практики помогают в&nbsp;трудный момент, и&nbsp;каждая объясняет, зачем нужны её&nbsp;шаги.</p></details>
-        <details><summary>Где&nbsp;мои&nbsp;данные?</summary><p>Задачи, сессии и&nbsp;настройки хранятся на&nbsp;iPhone, а&nbsp;их&nbsp;копия в&nbsp;личном iCloud. Аккаунт Опоре не&nbsp;нужен, рекламы нет, а&nbsp;резервная копия сохраняется одним файлом. Статус Plus Опора проверяет через App&nbsp;Store и&nbsp;RevenueCat под&nbsp;анонимным идентификатором и&nbsp;отправляет обезличенные события использования в&nbsp;TelemetryDeck и&nbsp;Google Analytics. В&nbsp;этих событиях нет&nbsp;текста задач и&nbsp;ответов практик. Подробности в&nbsp;<a href="../privacy.html">политике конфиденциальности</a>.</p></details>
+        <details><summary>Где&nbsp;мои&nbsp;данные?</summary><p>Задачи, сессии и&nbsp;настройки хранятся на&nbsp;iPhone, а&nbsp;их&nbsp;копия в&nbsp;личном iCloud (с&nbsp;версии&nbsp;1.37). Аккаунт Опоре не&nbsp;нужен, рекламы нет, а&nbsp;резервная копия сохраняется одним файлом. Статус Plus Опора проверяет через App&nbsp;Store и&nbsp;RevenueCat под&nbsp;анонимным идентификатором и&nbsp;отправляет обезличенные события использования в&nbsp;TelemetryDeck и&nbsp;Google Analytics. В&nbsp;этих событиях нет&nbsp;текста задач и&nbsp;ответов практик. Подробности в&nbsp;<a href="../privacy.html">политике конфиденциальности</a>.</p></details>
       </div>
     </div>
   </section>

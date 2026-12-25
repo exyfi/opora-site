@@ -163,7 +163,7 @@
    "name": "Kann ich Aufgaben mit Siri hinzufügen?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Ja. Mit „Opora, new task“ fügst du eine Aufgabe hinzu, mit „Opora, what’s next“ hörst du die nächste, und „Opora, help me start“ öffnet den Timer für die erste Aufgabe von heute. Auch Tippen geht in einer Zeile: „tomorrow at 3 pm“ oder „every Monday“ wird automatisch erkannt. Spracheingabe und getippte Termine funktionieren auf Englisch, Russisch, Ukrainisch und Spanisch."
+    "text": "Ja (ab Version 1.37). Mit „Opora, new task“ fügst du eine Aufgabe hinzu, mit „Opora, what’s next“ hörst du die nächste, und „Opora, help me start“ öffnet den Timer für die erste Aufgabe von heute. Auch Tippen geht in einer Zeile: „tomorrow at 3 pm“ oder „every Monday“ wird automatisch erkannt. Spracheingabe und getippte Termine funktionieren auf Englisch, Russisch, Ukrainisch und Spanisch."
    }
   },
   {
@@ -179,7 +179,7 @@
    "name": "Wo liegen meine Daten?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Aufgaben, Sitzungen und Einstellungen liegen auf deinem iPhone, mit einer Kopie in deiner privaten iCloud. Opora braucht kein Konto und zeigt keine Werbung, und du kannst ein Backup als einzelne Datei sichern. Deinen Plus-Status prüft Opora beim App Store und bei RevenueCat unter einer anonymen Kennung. De-identifizierte Nutzungsereignisse gehen an TelemetryDeck und Google Analytics. Sie enthalten weder Aufgabentexte noch Antworten aus den Übungen. Einzelheiten stehen in der Datenschutzerklärung."
+    "text": "Aufgaben, Sitzungen und Einstellungen liegen auf deinem iPhone, mit einer Kopie in deiner privaten iCloud (ab Version 1.37). Opora braucht kein Konto und zeigt keine Werbung, und du kannst ein Backup als einzelne Datei sichern. Deinen Plus-Status prüft Opora beim App Store und bei RevenueCat unter einer anonymen Kennung. De-identifizierte Nutzungsereignisse gehen an TelemetryDeck und Google Analytics. Sie enthalten weder Aufgabentexte noch Antworten aus den Übungen. Einzelheiten stehen in der Datenschutzerklärung."
    }
   }
  ]
@@ -311,7 +311,7 @@ finger weg vom motorrad</p>
       </div>
       <div class="reasons">
         <div><h3>Planer, Timer und Blocker in einem</h3><p>Such dir eine Aufgabe aus und starte eine Runde. Statt des Feeds siehst du in den Apps, die dich ablenken, einen Schild. Normalerweise braucht es dafür eine eigene App.</p></div>
-        <div><h3>Tag verpasst, nichts verloren</h3><p>Es gibt keine Serie, die reißen kann. Pflanzen, Level und Gewohnheiten bleiben, wo du sie gelassen hast.</p></div>
+        <div><h3>Tag verpasst, nichts verloren</h3><p>Pflanzen, Level und Gewohnheiten bleiben, wo du sie gelassen hast.</p></div>
         <div><h3>Einmal zahlen oder gar nicht</h3><p>Planer, Timer, Gewohnheiten und SOS sind kostenlos. Plus gibt es auch als Einmalkauf, ohne Abo.</p></div>
       </div>
     </div>
@@ -321,7 +321,7 @@ finger weg vom motorrad</p>
     <div class="wrap duo">
       <div>
         <h2 class="title" id="shield-title">Ein App-Blocker mit&nbsp;Türsteher</h2>
-        <p class="lead">Wähl die Apps aus, die dich ablenken. Während einer Fokusrunde erscheint statt der App ein Schild. Wenn du eine wirklich brauchst, kannst du sie für 10&nbsp;Minuten reinlassen. 3&nbsp;Apps zu blockieren ist kostenlos.</p>
+        <p class="lead">Wähl die Apps aus, die dich ablenken. Während einer Fokusrunde erscheint statt der App ein Schild. Wenn du eine wirklich brauchst, kannst du den Schild wegnehmen. Dann ist er bis zum Ende der Runde weg. 3&nbsp;Apps zu blockieren ist kostenlos.</p>
       </div>
       <div class="door">
         <div class="home">
@@ -342,8 +342,8 @@ finger weg vom motorrad</p>
           </div>
         </div>
         <p class="say who" aria-live="polite" data-stop="%? auf der liste.
-also nein" data-back="weitermachen" data-open="10 minuten.
-ich zähle mit">na los. mach eine auf</p>
+also nein" data-back="weitermachen" data-open="na schön.
+schild ist weg für diese runde">na los. mach eine auf</p>
         <img class="bouncer who" src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt="Birnagent, eine Birne mit Sonnenbrille und Funkgerät, bewacht die Tür">
       </div>
     </div>
@@ -369,7 +369,7 @@ im schlaf</p><img src="../art/taxcrab-neutral.webp" width="424" height="512" loa
         <div class="shot"><img src="../shots/137/de-day.webp" width="603" height="1311" loading="lazy" alt="Opora-Screen: Planer"></div>
       </div>
       <div class="panel" role="tabpanel" id="panel-meditation-hub" aria-labelledby="tab-meditation-hub" hidden>
-        <p class="about">Gesprochen, 1 bis 20&nbsp;Minuten lang. Eine ist für den Moment, in dem du nicht anfangen kannst. SOS und die kurzen Gedankenwolken sind kostenlos, der Rest ist in Plus.</p>
+        <p class="about">Gesprochen, 1 bis 20&nbsp;Minuten lang. Eine ist für den Moment, in dem du nicht anfangen kannst. SOS (ab Version&nbsp;1.37) und die kurzen Gedankenwolken sind kostenlos, der Rest ist in Plus.</p>
         <div class="host"><p class="say">mir geht’s gut.
 ehrlich</p><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
         <div class="shot"><img src="../shots/137/de-meditation-hub.webp" width="603" height="1311" loading="lazy" alt="Opora-Screen: Meditationen"></div>
@@ -410,7 +410,7 @@ ich überlege noch</p><img src="../art/torn-neutral.webp" width="424" height="51
         <li>Nenne 5 Dinge, die du siehst, 4, die du anfassen kannst, und 3, die du hörst.</li>
         <li>Kaltes Wasser und schnelle Bewegung, wenn die Gefühle zu laut werden.</li>
         <li>Eine Pause, bevor du auf Senden tippst.</li>
-        <li>Eine gesprochene SOS-Meditation, ab 1&nbsp;Minute.</li>
+        <li>Eine gesprochene SOS-Meditation, ab 1&nbsp;Minute (ab Version&nbsp;1.37).</li>
       </ul>
     </div>
   </section>
@@ -419,7 +419,7 @@ ich überlege noch</p><img src="../art/torn-neutral.webp" width="424" height="51
     <div class="wrap">
       <h2 class="title" id="price-title">Kostenlos und unbefristet</h2>
       <div class="gratis">
-        <ul class="free" role="list"><li>Planer, Gewohnheiten, Fokus-Timer und Hain</li><li>Alle SOS-Übungen und die SOS-Meditation</li><li>3 Apps blockieren</li><li>Die erste Skills-Lektion und ein Teil der zweiten</li></ul>
+        <ul class="free" role="list"><li>Planer, Gewohnheiten, Fokus-Timer und Hain</li><li>Alle SOS-Übungen und die SOS-Meditation (ab Version&nbsp;1.37)</li><li>3 Apps blockieren</li><li>Die erste Skills-Lektion und ein Teil der zweiten</li></ul>
         <div class="host legal"><p class="say">kostet nichts.
 der anwalt tobt</p><img src="../art/corporatefrog-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
@@ -428,7 +428,7 @@ der anwalt tobt</p><img src="../art/corporatefrog-neutral.webp" width="424" heig
         <div><img src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Bis zu 50 Apps, Kategorien und Websites blockieren</h3><p>Der Schild zählt, wie oft er dich zur Aufgabe zurückgeschickt hat.</p></div><p class="vs"><span>Kostenlos <b>3</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>50</b></span></p><div class="stat"><b>Schild in der Runde</b><strong>7-mal zurück</strong><span>zur Aufgabe in 7 Tagen</span><b>2,8 Std. in Runden mit Schild</b><span class="month">30 Tage: 12-mal zurück, 7,5 Std.</span></div></div>
         <div><img src="../art/banana-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Sieh, wann du dich am besten konzentrierst</h3><p>Ein Diagramm nach Uhrzeit, der Trend über 10 Wochen und ein Wochenrückblick.</p></div><div class="stat"><b>Fokus nach Uhrzeit</b><svg viewBox="0 0 300 118" aria-hidden="true"><path fill="#FAEBD7" d="M108 0h48v96h-48z"/><rect x="122" y="6" width="9" height="90" rx="2" fill="#C4730A"/><rect x="134" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="110" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="146" y="80.4" width="9" height="15.6" rx="2" fill="#1E9150"/><rect x="218" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><rect x="230" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><path stroke="#DDD5C5" d="M0 96h300"/><g fill="#5A5346" font-size="13" text-anchor="middle"><text x="6" y="114">0</text><text x="78" y="114">6</text><text x="150" y="114">12</text><text x="222" y="114">18</text></g></svg><span>Spitze: 10 Uhr</span></div></div>
         <div><img src="../art/wizardchicken-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Alle neun Skills-Lektionen</h3><p>Wie man anfängt, wie man dranbleibt, wie man sich ausruht. Mit einer Übung in jeder Lektion.</p></div><p class="vs"><span>Kostenlos <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>9</b></span></p></div>
-        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Alle acht Meditationen, bis zu 20 Minuten</h3><p>Gesprochen. Vor dem Fokus, vor dem Schlafen, am Lagerfeuer und eine für „kann nicht anfangen“.</p></div><p class="vs"><span>Kostenlos <b>2</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
+        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Alle acht Meditationen, bis zu 20 Minuten</h3><p>Gesprochen. Vor dem Fokus, vor dem Schlafen, am Lagerfeuer und eine für „kann nicht anfangen“.</p></div><p class="vs"><span>Kostenlos <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
       </div>
       <div class="offer">
         <div>
@@ -446,9 +446,9 @@ der anwalt tobt</p><img src="../art/corporatefrog-neutral.webp" width="424" heig
         <h2>Fragen</h2>
         <details><summary>Was passiert, wenn ich einen Tag verpasse?</summary><p>Nichts geht ein, und dein Level sinkt nie. Gewohnheiten, Pflanzen und dein Begleiter bleiben, wo du sie gelassen hast.</p></details>
         <details><summary>Was unterscheidet Opora von einem Pomodoro-Timer mit 25 Minuten?</summary><p>Startest du eine Runde aus einer Aufgabe, beginnt sie mit 5&nbsp;Minuten. Die Kalibrierung findet deine eigene Fokuslänge, ob 12&nbsp;Minuten oder 40, und du kannst sie für deine Runden speichern. Standardmäßig wartet der Timer bei jedem Wechsel zwischen Runde und Pause, bis du tippst.</p></details>
-        <details><summary>Kann ich Aufgaben mit Siri hinzufügen?</summary><p>Ja. Mit „Opora, new task“ fügst du eine Aufgabe hinzu, mit „Opora, what’s next“ hörst du die nächste, und „Opora, help me start“ öffnet den Timer für die erste Aufgabe von heute. Auch Tippen geht in einer Zeile: „tomorrow at 3 pm“ oder „every Monday“ wird automatisch erkannt. Spracheingabe und getippte Termine funktionieren auf Englisch, Russisch, Ukrainisch und Spanisch.</p></details>
+        <details><summary>Kann ich Aufgaben mit Siri hinzufügen?</summary><p>Ja (ab Version 1.37). Mit „Opora, new task“ fügst du eine Aufgabe hinzu, mit „Opora, what’s next“ hörst du die nächste, und „Opora, help me start“ öffnet den Timer für die erste Aufgabe von heute. Auch Tippen geht in einer Zeile: „tomorrow at 3 pm“ oder „every Monday“ wird automatisch erkannt. Spracheingabe und getippte Termine funktionieren auf Englisch, Russisch, Ukrainisch und Spanisch.</p></details>
         <details><summary>Ersetzt Opora eine Therapie?</summary><p>Nein. Opora ersetzt keine fachliche Behandlung. Die Übungen sind kurz und für schwierige Momente gedacht, und jede erklärt, wozu ihre Schritte da sind.</p></details>
-        <details><summary>Wo liegen meine Daten?</summary><p>Aufgaben, Sitzungen und Einstellungen liegen auf deinem iPhone, mit einer Kopie in deiner privaten iCloud. Opora braucht kein Konto und zeigt keine Werbung, und du kannst ein Backup als einzelne Datei sichern. Deinen Plus-Status prüft Opora beim App Store und bei RevenueCat unter einer anonymen Kennung. De-identifizierte Nutzungsereignisse gehen an TelemetryDeck und Google Analytics. Sie enthalten weder Aufgabentexte noch Antworten aus den Übungen. Einzelheiten stehen in der <a href="../privacy.html" hreflang="en">Datenschutzerklärung</a>.</p></details>
+        <details><summary>Wo liegen meine Daten?</summary><p>Aufgaben, Sitzungen und Einstellungen liegen auf deinem iPhone, mit einer Kopie in deiner privaten iCloud (ab Version 1.37). Opora braucht kein Konto und zeigt keine Werbung, und du kannst ein Backup als einzelne Datei sichern. Deinen Plus-Status prüft Opora beim App Store und bei RevenueCat unter einer anonymen Kennung. De-identifizierte Nutzungsereignisse gehen an TelemetryDeck und Google Analytics. Sie enthalten weder Aufgabentexte noch Antworten aus den Übungen. Einzelheiten stehen in der <a href="../privacy.html" hreflang="en">Datenschutzerklärung</a>.</p></details>
       </div>
     </div>
   </section>

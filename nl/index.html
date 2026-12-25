@@ -163,7 +163,7 @@
    "name": "Kan ik taken toevoegen met Siri?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Ja. Zeg ‘Opora, new task’ om een taak toe te voegen, ‘Opora, what’s next’ om de volgende te horen, of ‘Opora, help me start’ om de timer te openen voor de eerste taak van vandaag. Typen kan ook in één regel: ‘tomorrow at 3 pm’ of ‘every Monday’ wordt vanzelf herkend. Spraak en getypte datums werken in het Engels, Russisch, Oekraïens en Spaans."
+    "text": "Ja (vanaf versie 1.37). Zeg ‘Opora, new task’ om een taak toe te voegen, ‘Opora, what’s next’ om de volgende te horen, of ‘Opora, help me start’ om de timer te openen voor de eerste taak van vandaag. Typen kan ook in één regel: ‘tomorrow at 3 pm’ of ‘every Monday’ wordt vanzelf herkend. Spraak en getypte datums werken in het Engels, Russisch, Oekraïens en Spaans."
    }
   },
   {
@@ -179,7 +179,7 @@
    "name": "Waar staan mijn gegevens?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Taken, sessies en instellingen staan op je iPhone, met een kopie in je eigen iCloud. Opora heeft geen account nodig en toont geen reclame, en je kunt een back-up als één bestand bewaren. Opora controleert je Plus-status bij de App Store en RevenueCat met een anonieme code, en stuurt gedeïdentificeerde gebruiksgegevens naar TelemetryDeck en Google Analytics. Daar zitten geen taakteksten of antwoorden uit oefeningen bij. De details staan in het privacybeleid."
+    "text": "Taken, sessies en instellingen staan op je iPhone, met een kopie in je eigen iCloud (vanaf versie 1.37). Opora heeft geen account nodig en toont geen reclame, en je kunt een back-up als één bestand bewaren. Opora controleert je Plus-status bij de App Store en RevenueCat met een anonieme code, en stuurt gedeïdentificeerde gebruiksgegevens naar TelemetryDeck en Google Analytics. Daar zitten geen taakteksten of antwoorden uit oefeningen bij. De details staan in het privacybeleid."
    }
   }
  ]
@@ -311,7 +311,7 @@ blijf van die motor af</p>
       </div>
       <div class="reasons">
         <div><h3>Planner, timer en blocker in één</h3><p>Kies een taak en start een ronde. Open je een app die je afleidt, dan zie je een schild in plaats van de feed. Meestal heb je daar een aparte app voor nodig.</p></div>
-        <div><h3>Dag gemist, niets kwijt</h3><p>Er is geen reeks die je kunt verbreken. Planten, niveau en gewoontes blijven waar je ze achterliet.</p></div>
+        <div><h3>Dag gemist, niets kwijt</h3><p>Planten, niveau en gewoontes blijven waar je ze achterliet.</p></div>
         <div><h3>Betaal één keer, of betaal niet</h3><p>De planner, timer, gewoontes en SOS zijn gratis. Plus kun je eenmalig kopen, zonder abonnement.</p></div>
       </div>
     </div>
@@ -321,7 +321,7 @@ blijf van die motor af</p>
     <div class="wrap duo">
       <div>
         <h2 class="title" id="shield-title">Een app-blocker met&nbsp;een&nbsp;uitsmijter</h2>
-        <p class="lead">Kies de apps die je afleiden. Tijdens een focusronde krijg je een schild te zien in plaats van de app. Heb je er echt een nodig, dan kun je die 10&nbsp;minuten binnenlaten. 3&nbsp;apps blokkeren is gratis.</p>
+        <p class="lead">Kies de apps die je afleiden. Tijdens een focusronde krijg je een schild te zien in plaats van de app. Heb je er echt een nodig, dan kun je het schild weghalen. Het blijft weg tot het einde van de ronde. 3&nbsp;apps blokkeren is gratis.</p>
       </div>
       <div class="door">
         <div class="home">
@@ -342,8 +342,8 @@ blijf van die motor af</p>
           </div>
         </div>
         <p class="say who" aria-live="polite" data-stop="%? op de lijst.
-dus nee" data-back="doorgaan waar je was" data-open="10 minuten.
-ik tel mee">toe maar. open er een</p>
+dus nee" data-back="doorgaan waar je was" data-open="vooruit.
+geen schild deze ronde">toe maar. open er een</p>
         <img class="bouncer who" src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt="Peergent, een peer met zonnebril en portofoon, bewaakt de deur">
       </div>
     </div>
@@ -369,7 +369,7 @@ in mijn slaap</p><img src="../art/taxcrab-neutral.webp" width="424" height="512"
         <div class="shot"><img src="../shots/137/nl-day.webp" width="603" height="1311" loading="lazy" alt="Scherm in Opora: Planner"></div>
       </div>
       <div class="panel" role="tabpanel" id="panel-meditation-hub" aria-labelledby="tab-meditation-hub" hidden>
-        <p class="about">Gesproken, van 1 tot 20&nbsp;minuten. Er is er een voor als beginnen niet lukt. SOS en de korte Gedachtenwolken zijn gratis, de rest zit in Plus.</p>
+        <p class="about">Gesproken, van 1 tot 20&nbsp;minuten. Er is er een voor als beginnen niet lukt. SOS (vanaf versie&nbsp;1.37) en de korte Gedachtenwolken zijn gratis, de rest zit in Plus.</p>
         <div class="host"><p class="say">het gaat prima.
 echt</p><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
         <div class="shot"><img src="../shots/137/nl-meditation-hub.webp" width="603" height="1311" loading="lazy" alt="Scherm in Opora: Meditaties"></div>
@@ -410,7 +410,7 @@ ik twijfel nog</p><img src="../art/torn-neutral.webp" width="424" height="512" l
         <li>Noem 5 dingen die je ziet, 4 die je kunt aanraken en 3 die je hoort.</li>
         <li>Koud water en snel bewegen, als gevoelens te hard binnenkomen.</li>
         <li>Een pauze voordat je op verzenden tikt.</li>
-        <li>Een gesproken SOS-meditatie, vanaf 1&nbsp;minuut.</li>
+        <li>Een gesproken SOS-meditatie, vanaf 1&nbsp;minuut (vanaf versie&nbsp;1.37).</li>
       </ul>
     </div>
   </section>
@@ -419,7 +419,7 @@ ik twijfel nog</p><img src="../art/torn-neutral.webp" width="424" height="512" l
     <div class="wrap">
       <h2 class="title" id="price-title">Gratis, zonder einddatum</h2>
       <div class="gratis">
-        <ul class="free" role="list"><li>Planner, gewoontes, focustimer en bosje</li><li>Alle SOS-oefeningen en de SOS-meditatie</li><li>3 apps blokkeren</li><li>De eerste vaardigheidsles en een deel van de tweede</li></ul>
+        <ul class="free" role="list"><li>Planner, gewoontes, focustimer en bosje</li><li>Alle SOS-oefeningen en de SOS-meditatie (vanaf versie&nbsp;1.37)</li><li>3 apps blokkeren</li><li>De eerste vaardigheidsles en een deel van de tweede</li></ul>
         <div class="host legal"><p class="say">het is gratis.
 de advocaat is woest</p><img src="../art/corporatefrog-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
@@ -428,7 +428,7 @@ de advocaat is woest</p><img src="../art/corporatefrog-neutral.webp" width="424"
         <div><img src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Blokkeer tot 50 apps, categorieën en websites</h3><p>Het schild telt hoe vaak het je terugstuurde naar de taak.</p></div><p class="vs"><span>Gratis <b>3</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>50</b></span></p><div class="stat"><b>Schild tijdens de ronde</b><strong>7 keer terug</strong><span>naar de taak in 7 dagen</span><b>2,8 uur in rondes met schild</b><span class="month">30 dagen: 12 keer terug, 7,5 uur</span></div></div>
         <div><img src="../art/banana-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Zie wanneer je het best focust</h3><p>Een grafiek per uur, de trend over 10 weken en een weekoverzicht.</p></div><div class="stat"><b>Focus per uur van de dag</b><svg viewBox="0 0 300 118" aria-hidden="true"><path fill="#FAEBD7" d="M108 0h48v96h-48z"/><rect x="122" y="6" width="9" height="90" rx="2" fill="#C4730A"/><rect x="134" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="110" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="146" y="80.4" width="9" height="15.6" rx="2" fill="#1E9150"/><rect x="218" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><rect x="230" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><path stroke="#DDD5C5" d="M0 96h300"/><g fill="#5A5346" font-size="13" text-anchor="middle"><text x="6" y="114">0</text><text x="78" y="114">6</text><text x="150" y="114">12</text><text x="222" y="114">18</text></g></svg><span>Piek: 10:00</span></div></div>
         <div><img src="../art/wizardchicken-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Alle negen vaardigheidslessen</h3><p>Hoe je begint, hoe je niet afhaakt, hoe je uitrust. Met een oefening in elke les.</p></div><p class="vs"><span>Gratis <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>9</b></span></p></div>
-        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Alle acht meditaties, tot 20 minuten</h3><p>Gesproken. Voor het focussen, voor het slapen, bij het kampvuur en een voor ‘beginnen lukt niet’.</p></div><p class="vs"><span>Gratis <b>2</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
+        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>Alle acht meditaties, tot 20 minuten</h3><p>Gesproken. Voor het focussen, voor het slapen, bij het kampvuur en een voor ‘beginnen lukt niet’.</p></div><p class="vs"><span>Gratis <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
       </div>
       <div class="offer">
         <div>
@@ -446,9 +446,9 @@ de advocaat is woest</p><img src="../art/corporatefrog-neutral.webp" width="424"
         <h2>Vragen</h2>
         <details><summary>Wat gebeurt er als ik een dag mis?</summary><p>Er gaat niets dood en je niveau daalt nooit. Gewoontes, planten en je maatje blijven waar je ze achterliet.</p></details>
         <details><summary>Wat is het verschil tussen Opora en een pomodorotimer van 25 minuten?</summary><p>Een ronde die je vanuit een taak start, begint bij 5&nbsp;minuten. De kalibratie zoekt je eigen focuslengte, 12&nbsp;minuten of 40, en die kun je opslaan voor je rondes. Standaard wacht de timer op je tik bij elke overgang tussen ronde en pauze.</p></details>
-        <details><summary>Kan ik taken toevoegen met Siri?</summary><p>Ja. Zeg ‘Opora, new task’ om een taak toe te voegen, ‘Opora, what’s next’ om de volgende te horen, of ‘Opora, help me start’ om de timer te openen voor de eerste taak van vandaag. Typen kan ook in één regel: ‘tomorrow at 3 pm’ of ‘every Monday’ wordt vanzelf herkend. Spraak en getypte datums werken in het Engels, Russisch, Oekraïens en Spaans.</p></details>
+        <details><summary>Kan ik taken toevoegen met Siri?</summary><p>Ja (vanaf versie 1.37). Zeg ‘Opora, new task’ om een taak toe te voegen, ‘Opora, what’s next’ om de volgende te horen, of ‘Opora, help me start’ om de timer te openen voor de eerste taak van vandaag. Typen kan ook in één regel: ‘tomorrow at 3 pm’ of ‘every Monday’ wordt vanzelf herkend. Spraak en getypte datums werken in het Engels, Russisch, Oekraïens en Spaans.</p></details>
         <details><summary>Vervangt Opora therapie?</summary><p>Nee. Opora vervangt geen professionele hulp. Het zijn korte oefeningen voor een moeilijk moment, en bij elke oefening staat waar de stappen voor dienen.</p></details>
-        <details><summary>Waar staan mijn gegevens?</summary><p>Taken, sessies en instellingen staan op je iPhone, met een kopie in je eigen iCloud. Opora heeft geen account nodig en toont geen reclame, en je kunt een back-up als één bestand bewaren. Opora controleert je Plus-status bij de App Store en RevenueCat met een anonieme code, en stuurt gedeïdentificeerde gebruiksgegevens naar TelemetryDeck en Google Analytics. Daar zitten geen taakteksten of antwoorden uit oefeningen bij. De details staan in het <a href="../privacy.html" hreflang="en">privacybeleid</a>.</p></details>
+        <details><summary>Waar staan mijn gegevens?</summary><p>Taken, sessies en instellingen staan op je iPhone, met een kopie in je eigen iCloud (vanaf versie 1.37). Opora heeft geen account nodig en toont geen reclame, en je kunt een back-up als één bestand bewaren. Opora controleert je Plus-status bij de App Store en RevenueCat met een anonieme code, en stuurt gedeïdentificeerde gebruiksgegevens naar TelemetryDeck en Google Analytics. Daar zitten geen taakteksten of antwoorden uit oefeningen bij. De details staan in het <a href="../privacy.html" hreflang="en">privacybeleid</a>.</p></details>
       </div>
     </div>
   </section>

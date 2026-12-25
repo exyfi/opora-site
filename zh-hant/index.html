@@ -163,7 +163,7 @@
    "name": "可以用 Siri 新增任務嗎？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "可以。說「Opora, new task」新增任務，說「Opora, what’s next」聽下一件任務，說「Opora, help me start」打開今天第一件任務的計時器。打字也只要一行：「tomorrow at 3 pm」或「every Monday」會自動辨識。語音和輸入的日期支援英語、俄語、烏克蘭語和西班牙語。"
+    "text": "可以（1.37 版起）。說「Opora, new task」新增任務，說「Opora, what’s next」聽下一件任務，說「Opora, help me start」打開今天第一件任務的計時器。打字也只要一行：「tomorrow at 3 pm」或「every Monday」會自動辨識。語音和輸入的日期支援英語、俄語、烏克蘭語和西班牙語。"
    }
   },
   {
@@ -179,7 +179,7 @@
    "name": "我的資料存在哪裡？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "任務、專注紀錄和設定都存在你的 iPhone 上，並在你的私人 iCloud 裡留一份副本。Opora 不需要帳號，也沒有廣告，備份可以存成一個檔案。Opora 會用匿名識別碼向 App Store 和 RevenueCat 查詢你的 Plus 狀態，並傳送去識別化的使用事件給 TelemetryDeck 和 Google Analytics。這些事件不包含任務內容，也不包含練習裡的回答。詳情請見隱私權政策。"
+    "text": "任務、專注紀錄和設定都存在你的 iPhone 上，並在你的私人 iCloud 裡留一份副本（1.37 版起）。Opora 不需要帳號，也沒有廣告，備份可以存成一個檔案。Opora 會用匿名識別碼向 App Store 和 RevenueCat 查詢你的 Plus 狀態，並傳送去識別化的使用事件給 TelemetryDeck 和 Google Analytics。這些事件不包含任務內容，也不包含練習裡的回答。詳情請見隱私權政策。"
    }
   }
  ]
@@ -311,7 +311,7 @@
       </div>
       <div class="reasons">
         <div><h3>計畫、計時、封鎖都在一起</h3><p>挑一件任務，開始一輪。這時再點開那些讓你分心的 App，出現的是護盾，不是動態。通常這得另外裝一個 App。</p></div>
-        <div><h3>漏掉一天，什麼都不會少</h3><p>沒有會中斷的連續紀錄。植物、等級和習慣都留在原地。</p></div>
+        <div><h3>漏掉一天，什麼都不會少</h3><p>植物、等級和習慣都留在原地。</p></div>
         <div><h3>買斷，或是不花錢</h3><p>計畫、計時器、習慣和 SOS 都免費。Plus 可以一次買斷，不用訂閱。</p></div>
       </div>
     </div>
@@ -321,7 +321,7 @@
     <div class="wrap duo">
       <div>
         <h2 class="title" id="shield-title">有門神顧的 App 封鎖</h2>
-        <p class="lead">選出老是讓你分心的 App。專注的這一輪裡，打開它們只會看到護盾。真的需要時，可以放行 10&nbsp;分鐘。封鎖 3&nbsp;個 App 免費。</p>
+        <p class="lead">選出老是讓你分心的 App。專注的這一輪裡，打開它們只會看到護盾。真的需要時，可以撤掉護盾，這一輪結束前它不會再出現。封鎖 3&nbsp;個 App 免費。</p>
       </div>
       <div class="door">
         <div class="home">
@@ -342,8 +342,8 @@
           </div>
         </div>
         <p class="say who" aria-live="polite" data-stop="%？名單上有。
-所以，不行" data-back="沒事了，繼續忙" data-open="10 分鐘。
-我在數喔">來啊。開一個</p>
+所以，不行" data-back="沒事了，繼續忙" data-open="好吧。
+這一輪沒有護盾了">來啊。開一個</p>
         <img class="bouncer who" src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt="梨探員，一顆戴墨鏡、拿對講機守門的梨子">
       </div>
     </div>
@@ -369,7 +369,7 @@
         <div class="shot"><img src="../shots/137/zh-hant-day.webp" width="603" height="1311" loading="lazy" alt="Opora 的計畫畫面"></div>
       </div>
       <div class="panel" role="tabpanel" id="panel-meditation-hub" aria-labelledby="tab-meditation-hub" hidden>
-        <p class="about">英語語音，1 到 20&nbsp;分鐘。有一段專門留給動不起來的時候。SOS 和簡短的「思緒雲朵」免費，其他在 Plus 裡。</p>
+        <p class="about">英語語音，1 到 20&nbsp;分鐘。有一段專門留給動不起來的時候。SOS（1.37 版起） 和簡短的「思緒雲朵」免費，其他在 Plus 裡。</p>
         <div class="host"><p class="say">我沒事。
 真的</p><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
         <div class="shot"><img src="../shots/137/zh-hant-meditation-hub.webp" width="603" height="1311" loading="lazy" alt="Opora 的冥想畫面"></div>
@@ -410,7 +410,7 @@
         <li>說出 5 樣看得到的、4 樣摸得到的、3 樣聽得到的。</li>
         <li>情緒太滿的時候，用冷水和快速的動作。</li>
         <li>按下傳送之前，先停一下。</li>
-        <li>英語語音的 SOS 冥想，最短 1&nbsp;分鐘。</li>
+        <li>英語語音的 SOS 冥想，最短 1&nbsp;分鐘（1.37 版起）。</li>
       </ul>
     </div>
   </section>
@@ -419,7 +419,7 @@
     <div class="wrap">
       <h2 class="title" id="price-title">免費，沒有期限</h2>
       <div class="gratis">
-        <ul class="free" role="list"><li>計畫、習慣、專注計時器和小樹林</li><li>全部 SOS 練習和 SOS 冥想</li><li>封鎖 3 個 App</li><li>第一堂技能課和第二堂的一部分</li></ul>
+        <ul class="free" role="list"><li>計畫、習慣、專注計時器和小樹林</li><li>全部 SOS 練習和 SOS 冥想（1.37 版起）</li><li>封鎖 3 個 App</li><li>第一堂技能課和第二堂的一部分</li></ul>
         <div class="host legal"><p class="say">免費的。
 法務氣炸了</p><img src="../art/corporatefrog-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
@@ -428,7 +428,7 @@
         <div><img src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>最多封鎖 50 個 App、類別和網站</h3><p>護盾會記下它讓你回到任務的次數。</p></div><p class="vs"><span>免費 <b>3</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>50</b></span></p><div class="stat"><b>這一輪的護盾</b><strong>7 次</strong><span>7 天內回到任務</span><b>開著護盾專注 2.8 小時</b><span class="month">30 天：回到任務 12 次，7.5 小時</span></div></div>
         <div><img src="../art/banana-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>看看自己什麼時候最專注</h3><p>分時段的圖表、10 週的趨勢和一週回顧。</p></div><div class="stat"><b>各時段的專注狀況</b><svg viewBox="0 0 300 118" aria-hidden="true"><path fill="#FAEBD7" d="M108 0h48v96h-48z"/><rect x="122" y="6" width="9" height="90" rx="2" fill="#C4730A"/><rect x="134" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="110" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="146" y="80.4" width="9" height="15.6" rx="2" fill="#1E9150"/><rect x="218" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><rect x="230" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><path stroke="#DDD5C5" d="M0 96h300"/><g fill="#5A5346" font-size="13" text-anchor="middle"><text x="6" y="114">0</text><text x="78" y="114">6</text><text x="150" y="114">12</text><text x="222" y="114">18</text></g></svg><span>高峰：10:00</span></div></div>
         <div><img src="../art/wizardchicken-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>全部九堂技能課</h3><p>怎麼開始，怎麼不半途而廢，怎麼休息。每堂課都有練習。</p></div><p class="vs"><span>免費 <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>9</b></span></p></div>
-        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>全部八段冥想，最長 20 分鐘</h3><p>英語語音。專注前、睡前、營火旁，還有一段留給「動不起來」。</p></div><p class="vs"><span>免費 <b>2</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
+        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>全部八段冥想，最長 20 分鐘</h3><p>英語語音。專注前、睡前、營火旁，還有一段留給「動不起來」。</p></div><p class="vs"><span>免費 <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
       </div>
       <div class="offer">
         <div>
@@ -446,9 +446,9 @@
         <h2>常見問題</h2>
         <details><summary>漏掉一天會怎樣？</summary><p>什麼都不會枯死，等級也不會往下掉。習慣、植物和夥伴都留在原地。</p></details>
         <details><summary>Opora 和 25 分鐘的番茄鐘有什麼不同？</summary><p>從任務開始的一輪，起步是 5&nbsp;分鐘。校準會找出你自己的專注長度，可能是 12&nbsp;分鐘，也可能是 40&nbsp;分鐘，可以存下來用在每一輪。預設情況下，每到一個段落，計時器都會等你點一下再繼續。</p></details>
-        <details><summary>可以用 Siri 新增任務嗎？</summary><p>可以。說「Opora, new task」新增任務，說「Opora, what’s next」聽下一件任務，說「Opora, help me start」打開今天第一件任務的計時器。打字也只要一行：「tomorrow at 3 pm」或「every Monday」會自動辨識。語音和輸入的日期支援英語、俄語、烏克蘭語和西班牙語。</p></details>
+        <details><summary>可以用 Siri 新增任務嗎？</summary><p>可以（1.37 版起）。說「Opora, new task」新增任務，說「Opora, what’s next」聽下一件任務，說「Opora, help me start」打開今天第一件任務的計時器。打字也只要一行：「tomorrow at 3 pm」或「every Monday」會自動辨識。語音和輸入的日期支援英語、俄語、烏克蘭語和西班牙語。</p></details>
         <details><summary>Opora 能取代心理治療嗎？</summary><p>不能。Opora 不能取代專業人員的協助。這些是難熬時用的小練習，每個練習都會說明各個步驟的用意。</p></details>
-        <details><summary>我的資料存在哪裡？</summary><p>任務、專注紀錄和設定都存在你的 iPhone 上，並在你的私人 iCloud 裡留一份副本。Opora 不需要帳號，也沒有廣告，備份可以存成一個檔案。Opora 會用匿名識別碼向 App Store 和 RevenueCat 查詢你的 Plus 狀態，並傳送去識別化的使用事件給 TelemetryDeck 和 Google Analytics。這些事件不包含任務內容，也不包含練習裡的回答。詳情請見<a href="../privacy.html" hreflang="en">隱私權政策</a>。</p></details>
+        <details><summary>我的資料存在哪裡？</summary><p>任務、專注紀錄和設定都存在你的 iPhone 上，並在你的私人 iCloud 裡留一份副本（1.37 版起）。Opora 不需要帳號，也沒有廣告，備份可以存成一個檔案。Opora 會用匿名識別碼向 App Store 和 RevenueCat 查詢你的 Plus 狀態，並傳送去識別化的使用事件給 TelemetryDeck 和 Google Analytics。這些事件不包含任務內容，也不包含練習裡的回答。詳情請見<a href="../privacy.html" hreflang="en">隱私權政策</a>。</p></details>
       </div>
     </div>
   </section>

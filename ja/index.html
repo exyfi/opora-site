@@ -163,7 +163,7 @@
    "name": "Siriでタスクを追加できますか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "はい。「Opora, new task」でタスクを追加、「Opora, what’s next」で次のタスクを確認、「Opora, help me start」で今日の最初のタスクのタイマーが開きます。文字入力も1行で済み、「tomorrow at 3 pm」や「every Monday」はそのまま日時として認識されます。音声と、文字で入力した日時の認識は、英語、ロシア語、ウクライナ語、スペイン語に対応しています。"
+    "text": "はい（バージョン1.37から）。「Opora, new task」でタスクを追加、「Opora, what’s next」で次のタスクを確認、「Opora, help me start」で今日の最初のタスクのタイマーが開きます。文字入力も1行で済み、「tomorrow at 3 pm」や「every Monday」はそのまま日時として認識されます。音声と、文字で入力した日時の認識は、英語、ロシア語、ウクライナ語、スペイン語に対応しています。"
    }
   },
   {
@@ -179,7 +179,7 @@
    "name": "データはどこに保存されますか？",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "タスク、セッション、設定はiPhoneに保存され、コピーが自分専用のiCloudに入ります。Oporaはアカウント不要で広告もなく、バックアップを1つのファイルとして保存できます。Plusの利用状況は、匿名の識別子を使ってApp StoreとRevenueCatに確認します。また、個人を特定できない形にした利用イベントをTelemetryDeckとGoogle Analyticsに送信します。このイベントに、タスクの内容やエクササイズの回答は含まれません。詳しくはプライバシーポリシーをご覧ください。"
+    "text": "タスク、セッション、設定はiPhoneに保存され、コピーが自分専用のiCloudに入ります（バージョン1.37から）。Oporaはアカウント不要で広告もなく、バックアップを1つのファイルとして保存できます。Plusの利用状況は、匿名の識別子を使ってApp StoreとRevenueCatに確認します。また、個人を特定できない形にした利用イベントをTelemetryDeckとGoogle Analyticsに送信します。このイベントに、タスクの内容やエクササイズの回答は含まれません。詳しくはプライバシーポリシーをご覧ください。"
    }
   }
  ]
@@ -311,7 +311,7 @@
       </div>
       <div class="reasons">
         <div><h3>プランナー、<wbr>タイマー、<wbr>ブロッカーが<wbr>ひとつに</h3><p>タスクを<wbr>選んで<wbr>ラウンドを<wbr>始めると、<wbr>つい<wbr>開いてしまう<wbr>アプリには<wbr>フィードの<wbr>代わりに<wbr>シールドが<wbr>出ます。<wbr>ふつうは<wbr>別の<wbr>アプリが<wbr>必要な<wbr>機能です。</p></div>
-        <div><h3>1日<wbr>休んでも、<wbr>何も<wbr>失わない</h3><p>途切れて<wbr>困る<wbr>連続記録は<wbr>ありません。<wbr>植物も<wbr>レベルも<wbr>習慣も、<wbr>そのまま<wbr>残ります。</p></div>
+        <div><h3>1日<wbr>休んでも、<wbr>何も<wbr>失わない</h3><p>植物も<wbr>レベルも<wbr>習慣も、<wbr>そのまま<wbr>残ります。</p></div>
         <div><h3>買い切り、<wbr>または<wbr>無料の<wbr>まま</h3><p>プランナー、<wbr>タイマー、<wbr>習慣、<wbr>SOSは<wbr>無料。<wbr>Plusは<wbr>サブスクなしの<wbr>買い切りでも<wbr>買えます。</p></div>
       </div>
     </div>
@@ -321,7 +321,7 @@
     <div class="wrap duo">
       <div>
         <h2 class="title" id="shield-title">門番つきの<wbr>アプリブロッカー</h2>
-        <p class="lead">つい<wbr>開いてしまう<wbr>アプリを<wbr>選んで<wbr>おくと、<wbr>集中ラウンド中は<wbr>アプリの<wbr>代わりに<wbr>シールドが<wbr>開きます。<wbr>どうしても<wbr>必要なら、<wbr>10分だけ通せます。<wbr>3アプリまでの<wbr>ブロックは<wbr>無料です。</p>
+        <p class="lead">つい<wbr>開いてしまう<wbr>アプリを<wbr>選んで<wbr>おくと、<wbr>集中ラウンド中は<wbr>アプリの<wbr>代わりに<wbr>シールドが<wbr>開きます。<wbr>どうしても<wbr>必要なら、<wbr>シールドを<wbr>外せます。<wbr>その<wbr>ラウンドが<wbr>終わるまで<wbr>外れたままです。3アプリまでの<wbr>ブロックは<wbr>無料です。</p>
       </div>
       <div class="door">
         <div class="home">
@@ -342,8 +342,8 @@
           </div>
         </div>
         <p class="say who" aria-live="polite" data-stop="%？リストにあるな。
-はい、だめ" data-back="よし。持ち場に戻れ" data-open="10分だけだ。
-数えてるからな">ほら。開けてみな</p>
+はい、だめ" data-back="よし。持ち場に戻れ" data-open="しょうがない。
+この回は盾なしだ">ほら。開けてみな</p>
         <img class="bouncer who" src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt="ナシ軍曹。サングラスにトランシーバーで入口を見張る洋ナシ">
       </div>
     </div>
@@ -369,7 +369,7 @@
         <div class="shot"><img src="../shots/137/ja-day.webp" width="603" height="1311" loading="lazy" alt="Oporaのプランナー画面"></div>
       </div>
       <div class="panel" role="tabpanel" id="panel-meditation-hub" aria-labelledby="tab-meditation-hub" hidden>
-        <p class="about">英語音声で、<wbr>1分から<wbr>20分まで。<wbr>始められない<wbr>とき用も<wbr>あります。<wbr>SOSと<wbr>短い<wbr>「思考の<wbr>雲」は<wbr>無料、<wbr>残りは<wbr>Plusで。</p>
+        <p class="about">英語音声で、<wbr>1分から<wbr>20分まで。<wbr>始められない<wbr>とき用も<wbr>あります。<wbr>SOS（バージョン1.37から）と<wbr>短い<wbr>「思考の<wbr>雲」は<wbr>無料、<wbr>残りは<wbr>Plusで。</p>
         <div class="host"><p class="say">平気だよ。
 ほんとに</p><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
         <div class="shot"><img src="../shots/137/ja-meditation-hub.webp" width="603" height="1311" loading="lazy" alt="Oporaの瞑想画面"></div>
@@ -410,7 +410,7 @@
         <li>見える<wbr>ものを<wbr>5つ、<wbr>触れる<wbr>ものを<wbr>4つ、<wbr>聞こえる<wbr>ものを<wbr>3つ<wbr>挙げる。</li>
         <li>冷たい<wbr>水と<wbr>素早い<wbr>動き。<wbr>感情が<wbr>大きくなりすぎた<wbr>ときに。</li>
         <li>送信ボタンを<wbr>押す前に、<wbr>ひと呼吸。</li>
-        <li>英語音声の<wbr>SOS瞑想。<wbr>1分から。</li>
+        <li>英語音声の<wbr>SOS瞑想。<wbr>1分から（バージョン1.37から）。</li>
       </ul>
     </div>
   </section>
@@ -419,7 +419,7 @@
     <div class="wrap">
       <h2 class="title" id="price-title">無料。<wbr>期限なし</h2>
       <div class="gratis">
-        <ul class="free" role="list"><li>プランナー、<wbr>習慣、<wbr>集中タイマー、<wbr>森</li><li>すべての<wbr>SOSエクササイズと<wbr>SOS瞑想</li><li>3アプリまでの<wbr>ブロック</li><li>スキルレッスンの<wbr>1つ目と、<wbr>2つ目の<wbr>一部</li></ul>
+        <ul class="free" role="list"><li>プランナー、<wbr>習慣、<wbr>集中タイマー、<wbr>森</li><li>すべての<wbr>SOSエクササイズと<wbr>SOS瞑想（バージョン1.37から）</li><li>3アプリまでの<wbr>ブロック</li><li>スキルレッスンの<wbr>1つ目と、<wbr>2つ目の<wbr>一部</li></ul>
         <div class="host legal"><p class="say">無料なんだって。
 法務が激怒してる</p><img src="../art/corporatefrog-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
@@ -428,7 +428,7 @@
         <div><img src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>アプリ、<wbr>カテゴリ、<wbr>サイトを<wbr>合計50件まで<wbr>ブロック</h3><p>シールドで<wbr>タスクに<wbr>戻った<wbr>回数も<wbr>記録されます。</p></div><p class="vs"><span>無料 <b>3</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>50</b></span></p><div class="stat"><b>ラウンド中のシールド</b><strong>7回</strong><span>タスクに戻った回数（7日間）</span><b>シールド付きラウンド 2.8時間</b><span class="month">30日間：12回、7.5時間</span></div></div>
         <div><img src="../art/banana-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>集中しやすい<wbr>時間帯が<wbr>わかる</h3><p>時間帯別の<wbr>グラフ、<wbr>10週間の<wbr>推移、<wbr>1週間の<wbr>ふりかえり。</p></div><div class="stat"><b>時間帯別の集中</b><svg viewBox="0 0 300 118" aria-hidden="true"><path fill="#FAEBD7" d="M108 0h48v96h-48z"/><rect x="122" y="6" width="9" height="90" rx="2" fill="#C4730A"/><rect x="134" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="110" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="146" y="80.4" width="9" height="15.6" rx="2" fill="#1E9150"/><rect x="218" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><rect x="230" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><path stroke="#DDD5C5" d="M0 96h300"/><g fill="#5A5346" font-size="13" text-anchor="middle"><text x="6" y="114">0</text><text x="78" y="114">6</text><text x="150" y="114">12</text><text x="222" y="114">18</text></g></svg><span>ピーク：10:00</span></div></div>
         <div><img src="../art/wizardchicken-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>9つの<wbr>スキルレッスンすべて</h3><p>始め方、<wbr>投げ出さない<wbr>方法、<wbr>休み方。<wbr>どの<wbr>レッスンにも<wbr>練習が<wbr>あります。</p></div><p class="vs"><span>無料 <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>9</b></span></p></div>
-        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>8つの<wbr>瞑想すべて、<wbr>最長20分</h3><p>英語音声。<wbr>集中の<wbr>前に、<wbr>眠る<wbr>前に、<wbr>たき火の<wbr>そばで、<wbr>そして<wbr>「始められない」<wbr>ときに。</p></div><p class="vs"><span>無料 <b>2</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
+        <div><img src="../art/chill-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>8つの<wbr>瞑想すべて、<wbr>最長20分</h3><p>英語音声。<wbr>集中の<wbr>前に、<wbr>眠る<wbr>前に、<wbr>たき火の<wbr>そばで、<wbr>そして<wbr>「始められない」<wbr>ときに。</p></div><p class="vs"><span>無料 <b>1</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>8</b></span></p></div>
       </div>
       <div class="offer">
         <div>
@@ -446,9 +446,9 @@
         <h2>よくある質問</h2>
         <details><summary>1日休んだらどうなりますか？</summary><p>何も枯れず、レベルも下がりません。習慣も植物も相棒も、そのまま残っています。</p></details>
         <details><summary>25分のポモドーロタイマーとの違いは？</summary><p>タスクから始めるラウンドは5分からです。キャリブレーションで、12分でも40分でも自分に合う集中の長さを見つけ、ラウンドの長さとして保存できます。初期設定では、区切りごとにタイマーがタップを待ちます。</p></details>
-        <details><summary>Siriでタスクを追加できますか？</summary><p>はい。「Opora, new task」でタスクを追加、「Opora, what’s next」で次のタスクを確認、「Opora, help me start」で今日の最初のタスクのタイマーが開きます。文字入力も1行で済み、「tomorrow at 3 pm」や「every Monday」はそのまま日時として認識されます。音声と、文字で入力した日時の認識は、英語、ロシア語、ウクライナ語、スペイン語に対応しています。</p></details>
+        <details><summary>Siriでタスクを追加できますか？</summary><p>はい（バージョン1.37から）。「Opora, new task」でタスクを追加、「Opora, what’s next」で次のタスクを確認、「Opora, help me start」で今日の最初のタスクのタイマーが開きます。文字入力も1行で済み、「tomorrow at 3 pm」や「every Monday」はそのまま日時として認識されます。音声と、文字で入力した日時の認識は、英語、ロシア語、ウクライナ語、スペイン語に対応しています。</p></details>
         <details><summary>Oporaは治療の代わりになりますか？</summary><p>いいえ。Oporaは専門家によるケアの代わりにはなりません。収録しているのはつらいときのための短いエクササイズで、それぞれの手順に、何のためにするのかの説明があります。</p></details>
-        <details><summary>データはどこに保存されますか？</summary><p>タスク、セッション、設定はiPhoneに保存され、コピーが自分専用のiCloudに入ります。Oporaはアカウント不要で広告もなく、バックアップを1つのファイルとして保存できます。Plusの利用状況は、匿名の識別子を使ってApp StoreとRevenueCatに確認します。また、個人を特定できない形にした利用イベントをTelemetryDeckとGoogle Analyticsに送信します。このイベントに、タスクの内容やエクササイズの回答は含まれません。詳しくは<a href="../privacy.html" hreflang="en">プライバシーポリシー</a>をご覧ください。</p></details>
+        <details><summary>データはどこに保存されますか？</summary><p>タスク、セッション、設定はiPhoneに保存され、コピーが自分専用のiCloudに入ります（バージョン1.37から）。Oporaはアカウント不要で広告もなく、バックアップを1つのファイルとして保存できます。Plusの利用状況は、匿名の識別子を使ってApp StoreとRevenueCatに確認します。また、個人を特定できない形にした利用イベントをTelemetryDeckとGoogle Analyticsに送信します。このイベントに、タスクの内容やエクササイズの回答は含まれません。詳しくは<a href="../privacy.html" hreflang="en">プライバシーポリシー</a>をご覧ください。</p></details>
       </div>
     </div>
   </section>
