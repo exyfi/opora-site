@@ -31,6 +31,13 @@
   };
   const mood = (img, name) => { const next = new Image(); next.src = img.src.replace(/-(neutral|happy|excited|calm|sleeping)\.webp/, `-${name}.webp`); next.decode().then(() => { img.src = next.src; }, () => {}); };
 
+  // The sale line lives between two dates, both included, by the visitor's own calendar.
+  const sale = $('.sale');
+  if (sale) {
+    const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    sale.hidden = today < sale.dataset.from || today > sale.dataset.to;
+  }
+
   // The sky. Two weirdos paint it from a cradle, come back with the sun and hang it up. Its cord is the light switch of the page.
   const root = document.documentElement, hero = $('.hero'), sheet = $('.heaven'), cradle = $('.cradle'), sun = $('.sun'), hang = $('.hang');
   const swing = (deg) => calm.matches || hang.animate([0, deg, -deg * .7, deg * .4, -deg * .2, 0].map((r) => ({ transform: `rotate(${r}deg)`, easing: 'ease-in-out' })), { duration: 1500 });

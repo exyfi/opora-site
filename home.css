@@ -99,6 +99,7 @@ button { font: inherit; color: inherit; border: 0; background: none; padding: 0;
 .is-night .hero h1 em { color: var(--sun); }
 .hero .lead { margin-bottom: 1.375rem; }
 .fine { margin-top: .875rem; font-size: 1rem; font-weight: 600; }
+.sale { margin-top: .375rem; max-width: 30rem; }
 .pitch .get, .last .get { width: 100%; }
 
 /* The sky: a painted sheet, a cradle with two painters, a plywood sun on a rope, cardboard stars for the night */
