@@ -1,5 +1,5 @@
 /* The two home pages. Every other page keeps site.css. Colour tokens are DESIGN.md 1.37.
-   Motion rule: nothing loops. Three scenes play by themselves, once each: the sky, the heist and the lawn. The rest answers a touch.
+   Motion rule: nothing loops. Four scenes play by themselves, once each: the sky, the heist, the week and the lawn. The rest answers a touch.
    Day and night: tokens below, switched by the cord of the sun (class is-night on html). Nothing is stored. */
 
 :root {
@@ -211,10 +211,29 @@ button { font: inherit; color: inherit; border: 0; background: none; padding: 0;
 
 /* Why Opora */
 .why { background: var(--paper); padding-top: clamp(2rem, 4vw, 4rem); }
-.reasons { display: grid; gap: 1.5rem; margin-top: 1.75rem; }
 .fold { margin-top: 3rem; text-align: center; }
-.reasons h3, .sell h3, .fold { font-size: clamp(1.4375rem, 1.25rem + .8vw, 1.875rem); }
-.reasons p, .sell p { margin-top: .5rem; max-width: 32rem; }
+.missed h3 { font-size: clamp(1.75rem, 1.35rem + 1.7vw, 2.75rem); }
+.sell h3, .fold { font-size: clamp(1.4375rem, 1.25rem + .8vw, 1.875rem); }
+.sell p { margin-top: .5rem; max-width: 32rem; }
+
+/* A missed day. Seven beds, one weirdo asleep in one of them. A tap moves it, the other flowers stay. */
+.maker { margin-top: .5rem; color: var(--ink-soft); }
+.missed { margin-top: 3.5rem; text-align: center; }
+.missed p { text-wrap: balance; max-width: 34rem; margin: .75rem auto 0; font-size: clamp(1.0625rem, 1rem + .35vw, 1.25rem); }
+.why { padding-bottom: 0; }
+.week { --d: min((100vw - 1rem) / 7, 8rem); position: relative; margin-top: 5rem; }
+.turf { position: absolute; left: 0; bottom: 0; width: 100%; height: calc(var(--d) * .72 + 2.5rem); }
+.turf path { fill: var(--hill-3); }
+.days { position: relative; display: grid; grid-template-columns: repeat(7, var(--d)); width: calc(7 * var(--d)); margin-inline: auto; padding-bottom: 1rem; }
+.day { display: grid; justify-items: center; min-height: 3.25rem; font-size: clamp(.9375rem, .8rem + .5vw, 1.1875rem); font-weight: 800; line-height: 1.75rem; }
+.day svg { width: 100%; height: auto; overflow: visible; }
+.day span::first-letter { text-transform: uppercase; }
+.bud { transform-box: view-box; transform-origin: 40px 116px; transition: transform .45s var(--spring); }
+.is-bare .bud, .day[aria-pressed="true"] .bud { transform: scale(0); transition: transform .16s ease-in; }
+.idler { --w: calc(var(--d) * 1.22); position: absolute; left: calc((var(--at, 3) + .5) * var(--d) - var(--w) / 2); bottom: calc(2.75rem + var(--d) * .08); width: var(--w); pointer-events: none; }
+.idler img { width: 100%; }
+.idler .say { position: absolute; left: 0; bottom: calc(var(--d) * 1.3); max-width: calc(7 * var(--d)); box-shadow: 0 2px 10px rgb(42 37 29 / .16); }
+.idler.is-away { visibility: hidden; }
 
 /* The heist. One --u is 1/360 of the scene, so every size and jump scales together. */
 .heist { margin-top: 1.25rem; text-align: center; }
@@ -391,7 +410,6 @@ button { font: inherit; color: inherit; border: 0; background: none; padding: 0;
   .sell h3 { font-size: 1.25rem; }
 }
 @media (min-width: 59rem) {
-  .reasons { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
   .top .get { display: inline-flex; }
   .hero-grid { grid-template-columns: minmax(0, 1fr) 33rem; gap: 2rem; align-items: center; min-height: min(46rem, 100vh - 5rem); }
   .follow { display: none; }

@@ -1,4 +1,4 @@
-// Home page toys. Most answer the visitor's tap. The sky, the heist and the lawn play by themselves, once each; nothing loops.
+// Home page toys. Most answer the visitor's tap. The sky, the heist, the week and the lawn play by themselves, once each; nothing loops.
 (() => {
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -291,6 +291,67 @@
     // The five must stand above the button that follows the reader, or nobody sees them jump.
     }, { threshold: .5, rootMargin: `0px 0px -${$('.follow').offsetHeight}px` });
     near.observe(gang[0]);
+  }
+
+  // The week: flowers come up day by day, Puddle drops into one bed and sleeps there. A tap on another day moves it, and nothing else dies.
+  const week = $('.week'), days = $$('.day', week), idler = $('.idler', week), snore = $('.say', idler), excuses = week.dataset.lines.split('|');
+  const full7 = new Intl.DateTimeFormat(root.lang, { weekday: 'long', timeZone: 'UTC' });
+  days.forEach((d, i) => { d.setAttribute('aria-label', full7.format(Date.UTC(2024, 0, 1 + i))); });
+  // Swahili has no short names: where one doesn't fit its bed, all seven become single letters.
+  const fitDays = () => {
+    const label = (style) => { const f = new Intl.DateTimeFormat(root.lang, { weekday: style, timeZone: 'UTC' }); days.forEach((d, i) => { $('span', d).textContent = f.format(Date.UTC(2024, 0, 1 + i)); }); };
+    label('short');
+    if (days.some((d) => $('span', d).offsetWidth > d.offsetWidth - 2)) label('narrow');
+  };
+  let skipped = 3, excuse = 0;
+  // The bubble stays over the sleeper and inside the row, its tail points at the sleeper.
+  const mutter = (text) => {
+    say(snore, text);
+    const cell = days[0].offsetWidth, mid = (skipped + .5) * cell, w = snore.offsetWidth;
+    const left = Math.max(0, Math.min(7 * cell - w, mid - w / 2));
+    snore.style.left = `${left - mid + idler.offsetWidth / 2}px`;
+    snore.style.setProperty('--tail', `${mid - left - 6}px`);
+  };
+  const flop = (dx, height) => {
+    if (calm.matches) return;
+    const img = $('img', idler);
+    img.getAnimations().forEach((a) => a.cancel());
+    img.animate([
+      { transform: `translate(${dx}px, ${dx ? 0 : -height}px)`, easing: dx ? 'cubic-bezier(.2, .6, .4, 1)' : 'ease-in' },
+      ...(dx ? [{ transform: `translate(${dx / 2}px, ${-height}px) scale(.95, 1.06)`, offset: .4, easing: 'ease-in' }] : []),
+      { transform: 'none', offset: .7 }, { transform: 'translateY(6%) scale(1.12, .84)', offset: .8 }, { transform: 'none' },
+    ], { duration: 560 });
+    snore.animate([{ opacity: 0 }, { opacity: 0, offset: .75 }, { opacity: 1 }], { duration: 640 });
+  };
+  days.forEach((d, i) => d.addEventListener('click', () => {
+    const from = skipped;
+    if (i !== from) {
+      skipped = i;
+      days.forEach((o, k) => o.setAttribute('aria-pressed', k === i));
+      idler.style.setProperty('--at', i);
+    }
+    excuse = (excuse + 1) % excuses.length;
+    mutter(excuses[excuse]);
+    if (i === from) hop($('img', idler)); else flop((from - i) * d.offsetWidth, d.offsetWidth * .9);
+    trackOnce('week_skip');
+  }));
+  new ResizeObserver(() => { fitDays(); mutter(excuses[excuse]); }).observe(week);
+  document.fonts.addEventListener('loadingdone', () => requestAnimationFrame(() => { fitDays(); mutter(excuses[excuse]); }));
+  if (!calm.matches) {
+    days.forEach((d) => d.classList.add('is-bare'));
+    idler.classList.add('is-away');
+    const spring = new IntersectionObserver(async ([entry]) => {
+      if (!entry.isIntersecting) return;
+      spring.disconnect();
+      $('img', idler).loading = 'eager';
+      await $('img', idler).decode().catch(() => {});
+      for (const [i, d] of days.entries()) {
+        d.classList.remove('is-bare');
+        if (i === 3) { idler.classList.remove('is-away'); if (skipped === 3) flop(0, d.offsetWidth * 2); await wait(420); }
+        await wait(110);
+      }
+    }, { threshold: .6, rootMargin: `0px 0px -${$('.follow').offsetHeight}px` });
+    spring.observe($('.days'));
   }
 
   // Pictures of the closed tabs load before anyone opens them, so the phone is never black.

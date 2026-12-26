@@ -188,8 +188,8 @@
 <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../fonts/nunito.css">
-<link rel="stylesheet" href="../home.css?v=2cc84782">
-<script src="../home.js?v=2fcb4817" defer></script>
+<link rel="stylesheet" href="../home.css?v=fe85b52f">
+<script src="../home.js?v=d10174ed" defer></script>
 <script src="../ga.js" defer></script>
 </head>
 <body>
@@ -280,7 +280,8 @@
     <svg class="edge" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true"><path style="fill:var(--paper)" d="M0 60C260 0 520 6 780 44s460 34 660-14v66H0Z"/></svg>
     <div class="wrap">
       <h2 class="title" id="why-title">타이머를 켜면 피드가 잠겨요</h2>
-      <p class="lead">Opora는 ADHD가 있는 사람이 스스로 쓰려고 만들었어요.</p>
+      <p class="lead">할 일을 고르고 라운드를 시작하세요. 자꾸 열게 되는 앱을 열면 피드 대신 방패가 나와요. 보통은 앱을 따로 하나 더 깔아야 하는 기능이에요.</p>
+      <p class="lead maker">Opora는 ADHD가 있는 사람이 스스로 쓰려고 만들었어요.</p>
       <h3 class="fold">앱 다섯 개 대신 하나</h3>
       <ul class="crew" role="list"><li>플래너</li><li>타이머</li><li>방패</li><li>명상</li><li>스킬 레슨</li></ul>
       <div class="heist" data-woke="그거 의뢰인 오토바이야!" data-in="됐다.
@@ -309,10 +310,17 @@
           <div class="loot"><p>다섯 모두, 앱 하나에.</p><a class="get is-big" aria-label="무료로 시작하기, App Store" href="https://apps.apple.com/app/apple-store/id6800092761?pt=129292304&amp;ct=ko-home-heist&amp;mt=8"><span>무료로 시작하기</span><img class="badge" src="../art/app-store-en.svg" width="120" height="40" alt=""></a></div>
         </div>
       </div>
-      <div class="reasons">
-        <div><h3>플래너, 타이머, 앱 차단이 한곳에</h3><p>할 일을 고르고 라운드를 시작하세요. 자꾸 열게 되는 앱을 열면 피드 대신 방패가 나와요. 보통은 앱을 따로 하나 더 깔아야 하는 기능이에요.</p></div>
-        <div><h3>하루 빠져도 잃는 건 없어요</h3><p>식물, 레벨, 습관은 두고 간 그대로 있어요.</p></div>
-        <div><h3>한 번만 결제하거나, 안 하거나</h3><p>플래너, 타이머, 습관, SOS는 무료예요. Plus는 구독 없이 한 번만 결제해서 살 수도 있어요.</p></div>
+      <div class="missed">
+        <h3 id="week-title">하루 빠져도 잃는 건 없어요</h3>
+        <p>식물, 레벨, 습관은 두고 간 그대로 있어요. 요일을 탭하면 웅덩이가 그날을 건너뛰어요.</p>
+      </div>
+    </div>
+    <div class="week" data-lines="오늘 저 없어요|오늘도 없어요|꽃들아, 조용히|하루 건너뛰기가
+본업이에요">
+      <svg class="turf" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C240 0 470 8 740 24s470 18 700-8v104H0Z"/></svg>
+      <div class="days" role="group" aria-labelledby="week-title">
+        <button class="day" type="button" aria-pressed="false"><svg viewBox="0 0 80 132" aria-hidden="true"><ellipse cx="40" cy="118" rx="31" ry="10" fill="#7A4E32"/><ellipse cx="40" cy="115" rx="25" ry="6" fill="#93623F"/><g class="bud"><path d="M40 116C34 95 46 80 40 60" fill="none" stroke="#1D6B38" stroke-width="5" stroke-linecap="round"/><path d="M40 104c-13 1-19-5-21-13 12-2 19 4 21 13ZM40 98c12 0 18-6 19-14-11-1-18 5-19 14Z" fill="#2F7F3D"/><g fill="#F7A8C0"><circle cx="40.0" cy="45.0" r="11.7"/><circle cx="54.2" cy="55.4" r="11.7"/><circle cx="48.9" cy="72.2" r="11.7"/><circle cx="31.1" cy="72.2" r="11.7"/><circle cx="25.8" cy="55.4" r="11.7"/></g><circle cx="40" cy="60" r="9.3" fill="#F2A51E"/></g></svg><span></span></button><button class="day" type="button" aria-pressed="false"><svg viewBox="0 0 80 132" aria-hidden="true"><ellipse cx="40" cy="118" rx="31" ry="10" fill="#7A4E32"/><ellipse cx="40" cy="115" rx="25" ry="6" fill="#93623F"/><g class="bud"><path d="M40 116C46 101 34 89 40 74" fill="none" stroke="#1D6B38" stroke-width="5" stroke-linecap="round"/><path d="M40 104c-13 1-19-5-21-13 12-2 19 4 21 13ZM40 98c12 0 18-6 19-14-11-1-18 5-19 14Z" fill="#2F7F3D"/><g fill="#fff"><circle cx="40.0" cy="59.0" r="11.7"/><circle cx="54.2" cy="69.3" r="11.7"/><circle cx="48.9" cy="86.2" r="11.7"/><circle cx="31.1" cy="86.2" r="11.7"/><circle cx="25.8" cy="69.3" r="11.7"/></g><circle cx="40" cy="74" r="9.3" fill="#F2A51E"/></g></svg><span></span></button><button class="day" type="button" aria-pressed="false"><svg viewBox="0 0 80 132" aria-hidden="true"><ellipse cx="40" cy="118" rx="31" ry="10" fill="#7A4E32"/><ellipse cx="40" cy="115" rx="25" ry="6" fill="#93623F"/><g class="bud"><path d="M40 116C34 92 46 74 40 52" fill="none" stroke="#1D6B38" stroke-width="5" stroke-linecap="round"/><path d="M40 104c-13 1-19-5-21-13 12-2 19 4 21 13ZM40 98c12 0 18-6 19-14-11-1-18 5-19 14Z" fill="#2F7F3D"/><g fill="#FFD65C"><circle cx="40.0" cy="37.0" r="11.7"/><circle cx="54.2" cy="47.4" r="11.7"/><circle cx="48.9" cy="64.2" r="11.7"/><circle cx="31.1" cy="64.2" r="11.7"/><circle cx="25.8" cy="47.4" r="11.7"/></g><circle cx="40" cy="52" r="9.3" fill="#B86A12"/></g></svg><span></span></button><button class="day" type="button" aria-pressed="true"><svg viewBox="0 0 80 132" aria-hidden="true"><ellipse cx="40" cy="118" rx="31" ry="10" fill="#7A4E32"/><ellipse cx="40" cy="115" rx="25" ry="6" fill="#93623F"/><g class="bud"><path d="M40 116C46 98 34 85 40 68" fill="none" stroke="#1D6B38" stroke-width="5" stroke-linecap="round"/><path d="M40 104c-13 1-19-5-21-13 12-2 19 4 21 13ZM40 98c12 0 18-6 19-14-11-1-18 5-19 14Z" fill="#2F7F3D"/><g fill="#A9A3EE"><circle cx="40.0" cy="53.0" r="11.7"/><circle cx="54.2" cy="63.4" r="11.7"/><circle cx="48.9" cy="80.2" r="11.7"/><circle cx="31.1" cy="80.2" r="11.7"/><circle cx="25.8" cy="63.4" r="11.7"/></g><circle cx="40" cy="68" r="9.3" fill="#F2A51E"/></g></svg><span></span></button><button class="day" type="button" aria-pressed="false"><svg viewBox="0 0 80 132" aria-hidden="true"><ellipse cx="40" cy="118" rx="31" ry="10" fill="#7A4E32"/><ellipse cx="40" cy="115" rx="25" ry="6" fill="#93623F"/><g class="bud"><path d="M40 116C34 94 46 78 40 58" fill="none" stroke="#1D6B38" stroke-width="5" stroke-linecap="round"/><path d="M40 104c-13 1-19-5-21-13 12-2 19 4 21 13ZM40 98c12 0 18-6 19-14-11-1-18 5-19 14Z" fill="#2F7F3D"/><g fill="#F7A8C0"><circle cx="40.0" cy="43.0" r="11.7"/><circle cx="54.2" cy="53.4" r="11.7"/><circle cx="48.9" cy="70.2" r="11.7"/><circle cx="31.1" cy="70.2" r="11.7"/><circle cx="25.8" cy="53.4" r="11.7"/></g><circle cx="40" cy="58" r="9.3" fill="#F2A51E"/></g></svg><span></span></button><button class="day" type="button" aria-pressed="false"><svg viewBox="0 0 80 132" aria-hidden="true"><ellipse cx="40" cy="118" rx="31" ry="10" fill="#7A4E32"/><ellipse cx="40" cy="115" rx="25" ry="6" fill="#93623F"/><g class="bud"><path d="M40 116C46 102 34 92 40 78" fill="none" stroke="#1D6B38" stroke-width="5" stroke-linecap="round"/><path d="M40 104c-13 1-19-5-21-13 12-2 19 4 21 13ZM40 98c12 0 18-6 19-14-11-1-18 5-19 14Z" fill="#2F7F3D"/><g fill="#FFD65C"><circle cx="40.0" cy="63.0" r="11.7"/><circle cx="54.2" cy="73.3" r="11.7"/><circle cx="48.9" cy="90.2" r="11.7"/><circle cx="31.1" cy="90.2" r="11.7"/><circle cx="25.8" cy="73.3" r="11.7"/></g><circle cx="40" cy="78" r="9.3" fill="#B86A12"/></g></svg><span></span></button><button class="day" type="button" aria-pressed="false"><svg viewBox="0 0 80 132" aria-hidden="true"><ellipse cx="40" cy="118" rx="31" ry="10" fill="#7A4E32"/><ellipse cx="40" cy="115" rx="25" ry="6" fill="#93623F"/><g class="bud"><path d="M40 116C34 97 46 82 40 64" fill="none" stroke="#1D6B38" stroke-width="5" stroke-linecap="round"/><path d="M40 104c-13 1-19-5-21-13 12-2 19 4 21 13ZM40 98c12 0 18-6 19-14-11-1-18 5-19 14Z" fill="#2F7F3D"/><g fill="#fff"><circle cx="40.0" cy="49.0" r="11.7"/><circle cx="54.2" cy="59.4" r="11.7"/><circle cx="48.9" cy="76.2" r="11.7"/><circle cx="31.1" cy="76.2" r="11.7"/><circle cx="25.8" cy="59.4" r="11.7"/></g><circle cx="40" cy="64" r="9.3" fill="#F2A51E"/></g></svg><span></span></button>
+        <div class="idler"><p class="say">오늘 저 없어요</p><img src="../art/couch-sleeping.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
     </div>
   </section>
@@ -424,6 +432,7 @@
 법무팀이 난리 났어</p><img src="../art/corporatefrog-neutral.webp" width="424" height="512" loading="lazy" alt=""></div>
       </div>
       <h2 class="title">Plus는 더 많이 차단하고 스킬 레슨을 모두 열어요</h2>
+      <p class="lead">플래너, 타이머, 습관, SOS는 무료예요. Plus는 구독 없이 한 번만 결제해서 살 수도 있어요.</p>
       <div class="sell">
         <div><img src="../art/peargent-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>앱, 카테고리, 웹사이트를 50개까지 차단</h3><p>방패 덕에 할 일로 돌아간 횟수도 세어 줘요.</p></div><p class="vs"><span>무료 <b>3</b></span><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="m2 2 6 6-6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plus <b>50</b></span></p><div class="stat"><b>라운드 중 방패</b><strong>7번</strong><span>7일 동안 할 일로 복귀</span><b>방패를 켠 라운드 2.8시간</b><span class="month">30일: 12번 복귀, 7.5시간</span></div></div>
         <div><img src="../art/banana-neutral.webp" width="424" height="512" loading="lazy" alt=""><div><h3>집중이 가장 잘되는 시간 보기</h3><p>시간대별 그래프, 10주간의 추이, 한 주 돌아보기.</p></div><div class="stat"><b>시간대별 집중</b><svg viewBox="0 0 300 118" aria-hidden="true"><path fill="#FAEBD7" d="M108 0h48v96h-48z"/><rect x="122" y="6" width="9" height="90" rx="2" fill="#C4730A"/><rect x="134" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="110" y="36" width="9" height="60" rx="2" fill="#1E9150"/><rect x="146" y="80.4" width="9" height="15.6" rx="2" fill="#1E9150"/><rect x="218" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><rect x="230" y="88.8" width="9" height="7.2" rx="2" fill="#1E9150"/><path stroke="#DDD5C5" d="M0 96h300"/><g fill="#5A5346" font-size="13" text-anchor="middle"><text x="6" y="114">0</text><text x="78" y="114">6</text><text x="150" y="114">12</text><text x="222" y="114">18</text></g></svg><span>피크: 10:00</span></div></div>
