@@ -1021,41 +1021,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getopora.app/"/>
   </url>
   <url>
-    <loc>https://getopora.app/ha/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://getopora.app/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://getopora.app/id/"/>
-    <xhtml:link rel="alternate" hreflang="da" href="https://getopora.app/da/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://getopora.app/de/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://getopora.app/es/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://getopora.app/fr/"/>
-    <xhtml:link rel="alternate" hreflang="ha" href="https://getopora.app/ha/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://getopora.app/it/"/>
-    <xhtml:link rel="alternate" hreflang="sw" href="https://getopora.app/sw/"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://getopora.app/nl/"/>
-    <xhtml:link rel="alternate" hreflang="nb" href="https://getopora.app/nb/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://getopora.app/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="fi" href="https://getopora.app/fi/"/>
-    <xhtml:link rel="alternate" hreflang="sv" href="https://getopora.app/sv/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://getopora.app/vi/"/>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://getopora.app/tr/"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://getopora.app/ru/"/>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://getopora.app/uk/"/>
-    <xhtml:link rel="alternate" hreflang="mr" href="https://getopora.app/mr/"/>
-    <xhtml:link rel="alternate" hreflang="hi" href="https://getopora.app/hi/"/>
-    <xhtml:link rel="alternate" hreflang="bn" href="https://getopora.app/bn/"/>
-    <xhtml:link rel="alternate" hreflang="gu" href="https://getopora.app/gu/"/>
-    <xhtml:link rel="alternate" hreflang="ta" href="https://getopora.app/ta/"/>
-    <xhtml:link rel="alternate" hreflang="te" href="https://getopora.app/te/"/>
-    <xhtml:link rel="alternate" hreflang="kn" href="https://getopora.app/kn/"/>
-    <xhtml:link rel="alternate" hreflang="ml" href="https://getopora.app/ml/"/>
-    <xhtml:link rel="alternate" hreflang="th" href="https://getopora.app/th/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://getopora.app/ja/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://getopora.app/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://getopora.app/zh-hant/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://getopora.app/ko/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://getopora.app/"/>
-  </url>
-  <url>
     <loc>https://getopora.app/adhd-test/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://getopora.app/adhd-test/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://getopora.app/ru/adhd-test/"/>
